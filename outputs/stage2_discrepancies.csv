@@ -1,0 +1,43 @@
+Date,Home Team,Away Team,Moneyline Home,Moneyline Away,p_home_raw,p_away_raw,p_home_fair,p_away_fair,p_home_baseline,p_away_baseline,delta_home,delta_away,flag_home,flag_away
+2025-12-23,Toronto Maple Leafs,Pittsburgh Penguins,1.28,3.6,0.78125,0.2777777777777778,0.7377049180327869,0.26229508196721313,,,,,False,False
+2025-12-23,Detroit Red Wings,Dallas Stars,2.05,1.79,0.48780487804878053,0.5586592178770949,0.46614583333333337,0.5338541666666666,,,,,False,False
+2025-12-23,Washington Capitals,New York Rangers,1.62,2.34,0.6172839506172839,0.4273504273504274,0.5909090909090909,0.40909090909090917,,,,,False,False
+2025-12-23,Boston Bruins,Montréal Canadiens,1.83,2.0,0.5464480874316939,0.5,0.5221932114882506,0.47780678851174935,,,,,False,False
+2025-12-23,Ottawa Senators,Buffalo Sabres,1.62,2.32,0.6172839506172839,0.4310344827586207,0.5888324873096447,0.4111675126903554,,,,,False,False
+2025-12-23,New York Islanders,New Jersey Devils,2.12,1.75,0.4716981132075471,0.5714285714285714,0.45219638242894056,0.5478036175710594,,,,,False,False
+2025-12-23,Carolina Hurricanes,Florida Panthers,1.7,2.18,0.5882352941176471,0.4587155963302752,0.5618556701030928,0.43814432989690716,,,,,False,False
+2025-12-23,Minnesota Wild,Nashville Predators,1.56,2.46,0.641025641025641,0.4065040650406504,0.6119402985074627,0.3880597014925373,,,,,False,False
+2025-12-23,Chicago Blackhawks,Philadelphia Flyers,2.02,1.82,0.49504950495049505,0.5494505494505494,0.4739583333333334,0.5260416666666667,,,,,False,False
+2025-12-23,Colorado Avalanche,Utah Mammoth,1.38,3.1,0.7246376811594204,0.3225806451612903,0.6919642857142858,0.30803571428571425,,,,,False,False
+2025-12-23,Edmonton Oilers,Calgary Flames,1.68,2.22,0.5952380952380952,0.4504504504504504,0.5692307692307692,0.43076923076923074,,,,,False,False
+2025-12-23,Vegas Golden Knights,San Jose Sharks,1.48,2.72,0.6756756756756757,0.3676470588235294,0.6476190476190476,0.35238095238095235,,,,,False,False
+2025-12-23,Los Angeles Kings,Seattle Kraken,1.42,2.95,0.7042253521126761,0.3389830508474576,0.6750572082379863,0.32494279176201374,,,,,False,False
+2025-12-23,New York Islanders,New York Rangers,,,,,,,,,,,False,False
+2025-12-23,Buffalo Sabres,Boston Bruins,,,,,,,,,,,False,False
+2025-12-23,Toronto Maple Leafs,Ottawa Senators,,,,,,,,,,,False,False
+2025-12-23,Florida Panthers,Tampa Bay Lightning,,,,,,,,,,,False,False
+2025-12-23,New Jersey Devils,Washington Capitals,,,,,,,,,,,False,False
+2025-12-23,Carolina Hurricanes,Detroit Red Wings,,,,,,,,,,,False,False
+2025-12-23,Winnipeg Jets,Minnesota Wild,,,,,,,,,,,False,False
+2025-12-23,St. Louis Blues,Nashville Predators,,,,,,,,,,,False,False
+2025-12-23,Dallas Stars,Chicago Blackhawks,,,,,,,,,,,False,False
+2025-12-23,Los Angeles Kings,Anaheim Ducks,,,,,,,,,,,False,False
+2025-12-23,Calgary Flames,Edmonton Oilers,1.68,2.22,0.5952380952380952,0.4504504504504504,0.5692307692307692,0.43076923076923074,,,,,False,False
+2025-12-23,Vancouver Canucks,San Jose Sharks,,,,,,,,,,,False,False
+2025-12-23,Vegas Golden Knights,Colorado Avalanche,,,,,,,,,,,False,False
+2025-12-23,Tampa Bay Lightning,Montréal Canadiens,,,,,,,,,,,False,False
+2025-12-23,Columbus Blue Jackets,New York Islanders,,,,,,,,,,,False,False
+2025-12-23,Detroit Red Wings,Toronto Maple Leafs,,,,,,,,,,,False,False
+2025-12-23,Chicago Blackhawks,Pittsburgh Penguins,,,,,,,,,,,False,False
+2025-12-23,Seattle Kraken,Philadelphia Flyers,,,,,,,,,,,False,False
+2025-12-23,Ottawa Senators,Columbus Blue Jackets,,,,,,,,,,,False,False
+2025-12-23,Florida Panthers,Washington Capitals,,,,,,,,,,,False,False
+2025-12-23,Carolina Hurricanes,New York Rangers,,,,,,,,,,,False,False
+2025-12-23,Winnipeg Jets,Edmonton Oilers,,,,,,,,,,,False,False
+2025-12-23,St. Louis Blues,Buffalo Sabres,,,,,,,,,,,False,False
+2025-12-23,Colorado Avalanche,Los Angeles Kings,,,,,,,,,,,False,False
+2025-12-23,Utah Mammoth,Nashville Predators,,,,,,,,,,,False,False
+2025-12-23,Calgary Flames,Boston Bruins,,,,,,,,,,,False,False
+2025-12-23,Vegas Golden Knights,Minnesota Wild,,,,,,,,,,,False,False
+2025-12-23,Anaheim Ducks,San Jose Sharks,,,,,,,,,,,False,False
+2025-12-23,Seattle Kraken,Vancouver Canucks,,,,,,,,,,,False,False
