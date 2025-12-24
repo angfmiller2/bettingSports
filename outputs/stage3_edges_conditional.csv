@@ -1,0 +1,29 @@
+Date,NHL Game ID,Game,Market,Side,Line,Today Odds,Today Implied Prob,Rest Bucket,Baseline Mean Prob,Baseline Std,Baseline N,Baseline Level Used,Edge,Flag,Sort Key,Team,Opponent,Opponent Bucket,Strength Diff Bucket
+2025-12-23,,Seattle Kraken @ Los Angeles Kings,Moneyline,Home,,1.42,0.7042,0,0.2936,0.4575,109,B,0.4106,MODEL_MISMATCH,0.4106,Los Angeles Kings,Seattle Kraken,HIGH,LOW
+2025-12-23,,Pittsburgh Penguins @ Toronto Maple Leafs,Moneyline,Home,,1.28,0.7812,0,0.473,0.501,148,B,0.3083,MODEL_MISMATCH,0.3083,Toronto Maple Leafs,Pittsburgh Penguins,LOW,LOW
+2025-12-23,,San Jose Sharks @ Vegas Golden Knights,Moneyline,Home,,1.48,0.6757,1,0.431,0.4974,116,B,0.2446,MODEL_MISMATCH,0.2446,Vegas Golden Knights,San Jose Sharks,MID,LOW
+2025-12-23,,New York Rangers @ Washington Capitals,Moneyline,Away,,2.34,0.4274,1,0.6319,0.484,144,B,-0.2046,MODEL_MISMATCH,0.2046,New York Rangers,Washington Capitals,LOW,HIGH
+2025-12-23,,Pittsburgh Penguins @ Toronto Maple Leafs,Moneyline,Away,,3.6,0.2778,0,0.4524,0.4997,126,B,-0.1746,EDGE,0.1746,Pittsburgh Penguins,Toronto Maple Leafs,LOW,HIGH
+2025-12-23,,Calgary Flames @ Edmonton Oilers,Moneyline,Away,,2.22,0.4505,2,0.3,0.4599,140,B,0.1505,EDGE,0.1505,Calgary Flames,Edmonton Oilers,HIGH,MID
+2025-12-23,,Utah Mammoth @ Colorado Avalanche,Moneyline,Home,,1.38,0.7246,1,0.875,0.3322,112,B,-0.1504,EDGE,0.1504,Colorado Avalanche,Utah Mammoth,HIGH,HIGH
+2025-12-23,,Dallas Stars @ Detroit Red Wings,Moneyline,Away,,1.79,0.5587,1,0.6842,0.4666,133,B,-0.1256,EDGE,0.1256,Dallas Stars,Detroit Red Wings,HIGH,HIGH
+2025-12-23,,Buffalo Sabres @ Ottawa Senators,Moneyline,Home,,1.62,0.6173,1,0.5,0.5022,112,B,0.1173,EDGE,0.1173,Ottawa Senators,Buffalo Sabres,HIGH,MID
+2025-12-23,,Dallas Stars @ Detroit Red Wings,Moneyline,Home,,2.05,0.4878,1,0.5912,0.4934,137,B,-0.1034,EDGE,0.1034,Detroit Red Wings,Dallas Stars,HIGH,MID
+2025-12-23,,Buffalo Sabres @ Ottawa Senators,Moneyline,Away,,2.32,0.431,1,0.3443,0.4771,122,B,0.0868,EDGE,0.0868,Buffalo Sabres,Ottawa Senators,HIGH,MID
+2025-12-23,,Utah Mammoth @ Colorado Avalanche,Moneyline,Away,,3.1,0.3226,1,0.4091,0.4933,154,B,-0.0865,EDGE,0.0865,Utah Mammoth,Colorado Avalanche,HIGH,LOW
+2025-12-23,,Philadelphia Flyers @ Chicago Blackhawks,Moneyline,Home,,2.02,0.495,2,0.4118,0.4942,119,B,0.0833,EDGE,0.0833,Chicago Blackhawks,Philadelphia Flyers,MID,LOW
+2025-12-23,,Philadelphia Flyers @ Chicago Blackhawks,Moneyline,Away,,1.82,0.5495,0,0.4667,0.5013,105,B,0.0828,EDGE,0.0828,Philadelphia Flyers,Chicago Blackhawks,LOW,HIGH
+2025-12-23,,Seattle Kraken @ Los Angeles Kings,Moneyline,Away,,2.95,0.339,0,0.4118,0.4942,119,B,-0.0728,EDGE,0.0728,Seattle Kraken,Los Angeles Kings,LOW,HIGH
+2025-12-23,,San Jose Sharks @ Vegas Golden Knights,Moneyline,Away,,2.72,0.3676,2,0.437,0.4981,119,B,-0.0693,EDGE,0.0693,San Jose Sharks,Vegas Golden Knights,LOW,HIGH
+2025-12-23,,Montréal Canadiens @ Boston Bruins,Moneyline,Home,,1.83,0.5464,1,0.6111,0.4892,144,B,-0.0647,EDGE,0.0647,Boston Bruins,Montréal Canadiens,MID,LOW
+2025-12-23,,Montréal Canadiens @ Boston Bruins,Moneyline,Away,,2.0,0.5,1,0.5625,0.4983,112,B,-0.0625,EDGE,0.0625,Montréal Canadiens,Boston Bruins,LOW,HIGH
+2025-12-23,,Florida Panthers @ Carolina Hurricanes,Moneyline,Home,,1.7,0.5882,2,0.6471,0.4799,119,B,-0.0588,EDGE,0.0588,Carolina Hurricanes,Florida Panthers,HIGH,LOW
+2025-12-23,,New Jersey Devils @ New York Islanders,Moneyline,Home,,2.12,0.4717,2,0.5263,0.5012,133,B,-0.0546,EDGE,0.0546,New York Islanders,New Jersey Devils,MID,LOW
+2025-12-23,,Edmonton Oilers @ Calgary Flames,Moneyline,Home,,1.68,0.5952,2,0.5431,0.5003,116,B,0.0521,EDGE,0.0521,Calgary Flames,Edmonton Oilers,HIGH,MID
+2025-12-23,,Edmonton Oilers @ Calgary Flames,Moneyline,Away,,2.22,0.4505,1,0.3987,0.4912,158,B,0.0517,EDGE,0.0517,Edmonton Oilers,Calgary Flames,HIGH,MID
+2025-12-23,,Nashville Predators @ Minnesota Wild,Moneyline,Away,,2.46,0.4065,1,0.3571,0.4816,98,B,0.0494,EDGE,0.0494,Nashville Predators,Minnesota Wild,HIGH,MID
+2025-12-23,,New York Rangers @ Washington Capitals,Moneyline,Home,,1.62,0.6173,1,0.5827,0.4949,139,B,0.0346,EDGE,0.0346,Washington Capitals,New York Rangers,MID,LOW
+2025-12-23,,Florida Panthers @ Carolina Hurricanes,Moneyline,Away,,2.18,0.4587,2,0.49,0.5024,100,B,-0.0313,EDGE,0.0313,Florida Panthers,Carolina Hurricanes,MID,HIGH
+2025-12-23,,New Jersey Devils @ New York Islanders,Moneyline,Away,,1.75,0.5714,1,0.5455,0.4998,132,B,0.026,,0.026,New Jersey Devils,New York Islanders,LOW,HIGH
+2025-12-23,,Nashville Predators @ Minnesota Wild,Moneyline,Home,,1.56,0.641,1,0.619,0.4873,147,B,0.022,,0.022,Minnesota Wild,Nashville Predators,HIGH,MID
+2025-12-23,,Calgary Flames @ Edmonton Oilers,Moneyline,Home,,1.68,0.5952,1,0.6,0.4922,105,B,-0.0048,,0.0048,Edmonton Oilers,Calgary Flames,HIGH,MID
