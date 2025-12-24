@@ -1,43 +1,463 @@
-Date,Home Team,Away Team,Moneyline Home,Moneyline Away
-2025-12-23,Toronto Maple Leafs,Pittsburgh Penguins,1.28,3.6
-2025-12-23,Detroit Red Wings,Dallas Stars,2.05,1.79
-2025-12-23,Washington Capitals,New York Rangers,1.62,2.34
-2025-12-23,Boston Bruins,Montréal Canadiens,1.83,2.0
-2025-12-23,Ottawa Senators,Buffalo Sabres,1.62,2.32
-2025-12-23,New York Islanders,New Jersey Devils,2.12,1.75
-2025-12-23,Carolina Hurricanes,Florida Panthers,1.7,2.18
-2025-12-23,Minnesota Wild,Nashville Predators,1.56,2.46
-2025-12-23,Chicago Blackhawks,Philadelphia Flyers,2.02,1.82
-2025-12-23,Colorado Avalanche,Utah Mammoth,1.38,3.1
-2025-12-23,Edmonton Oilers,Calgary Flames,1.68,2.22
-2025-12-23,Vegas Golden Knights,San Jose Sharks,1.48,2.72
-2025-12-23,Los Angeles Kings,Seattle Kraken,1.42,2.95
-2025-12-23,New York Islanders,New York Rangers,,
-2025-12-23,Buffalo Sabres,Boston Bruins,,
-2025-12-23,Toronto Maple Leafs,Ottawa Senators,,
-2025-12-23,Florida Panthers,Tampa Bay Lightning,,
-2025-12-23,New Jersey Devils,Washington Capitals,,
-2025-12-23,Carolina Hurricanes,Detroit Red Wings,,
-2025-12-23,Winnipeg Jets,Minnesota Wild,,
-2025-12-23,St. Louis Blues,Nashville Predators,,
-2025-12-23,Dallas Stars,Chicago Blackhawks,,
-2025-12-23,Los Angeles Kings,Anaheim Ducks,,
-2025-12-23,Calgary Flames,Edmonton Oilers,1.68,2.22
-2025-12-23,Vancouver Canucks,San Jose Sharks,,
-2025-12-23,Vegas Golden Knights,Colorado Avalanche,,
-2025-12-23,Tampa Bay Lightning,Montréal Canadiens,,
-2025-12-23,Columbus Blue Jackets,New York Islanders,,
-2025-12-23,Detroit Red Wings,Toronto Maple Leafs,,
-2025-12-23,Chicago Blackhawks,Pittsburgh Penguins,,
-2025-12-23,Seattle Kraken,Philadelphia Flyers,,
-2025-12-23,Ottawa Senators,Columbus Blue Jackets,,
-2025-12-23,Florida Panthers,Washington Capitals,,
-2025-12-23,Carolina Hurricanes,New York Rangers,,
-2025-12-23,Winnipeg Jets,Edmonton Oilers,,
-2025-12-23,St. Louis Blues,Buffalo Sabres,,
-2025-12-23,Colorado Avalanche,Los Angeles Kings,,
-2025-12-23,Utah Mammoth,Nashville Predators,,
-2025-12-23,Calgary Flames,Boston Bruins,,
-2025-12-23,Vegas Golden Knights,Minnesota Wild,,
-2025-12-23,Anaheim Ducks,San Jose Sharks,,
-2025-12-23,Seattle Kraken,Vancouver Canucks,,
+Date,NHL Game ID,Home Team,Away Team,Moneyline Home,Moneyline Away,Spread Line,Spread Home,Spread Away,Total Line,Total Over,Total Under,FanDuel Available,Snapshot Timestamp,Bookmaker,Event ID
+2025-12-23,,Toronto Maple Leafs,Pittsburgh Penguins,1.28,3.6,,,,,,,,,,
+2025-12-23,,Detroit Red Wings,Dallas Stars,2.05,1.79,,,,,,,,,,
+2025-12-23,,Washington Capitals,New York Rangers,1.62,2.34,,,,,,,,,,
+2025-12-23,,Boston Bruins,Montréal Canadiens,1.83,2.0,,,,,,,,,,
+2025-12-23,,Ottawa Senators,Buffalo Sabres,1.62,2.32,,,,,,,,,,
+2025-12-23,,New York Islanders,New Jersey Devils,2.12,1.75,,,,,,,,,,
+2025-12-23,,Carolina Hurricanes,Florida Panthers,1.7,2.18,,,,,,,,,,
+2025-12-23,,Minnesota Wild,Nashville Predators,1.56,2.46,,,,,,,,,,
+2025-12-23,,Chicago Blackhawks,Philadelphia Flyers,2.02,1.82,,,,,,,,,,
+2025-12-23,,Colorado Avalanche,Utah Mammoth,1.38,3.1,,,,,,,,,,
+2025-12-23,,Edmonton Oilers,Calgary Flames,1.68,2.22,,,,,,,,,,
+2025-12-23,,Vegas Golden Knights,San Jose Sharks,1.48,2.72,,,,,,,,,,
+2025-12-23,,Los Angeles Kings,Seattle Kraken,1.42,2.95,,,,,,,,,,
+2025-12-23,,New York Islanders,New York Rangers,,,,,,,,,,,,
+2025-12-23,,Buffalo Sabres,Boston Bruins,,,,,,,,,,,,
+2025-12-23,,Toronto Maple Leafs,Ottawa Senators,,,,,,,,,,,,
+2025-12-23,,Florida Panthers,Tampa Bay Lightning,,,,,,,,,,,,
+2025-12-23,,New Jersey Devils,Washington Capitals,,,,,,,,,,,,
+2025-12-23,,Carolina Hurricanes,Detroit Red Wings,,,,,,,,,,,,
+2025-12-23,,Winnipeg Jets,Minnesota Wild,,,,,,,,,,,,
+2025-12-23,,St. Louis Blues,Nashville Predators,,,,,,,,,,,,
+2025-12-23,,Dallas Stars,Chicago Blackhawks,,,,,,,,,,,,
+2025-12-23,,Los Angeles Kings,Anaheim Ducks,,,,,,,,,,,,
+2025-12-23,,Calgary Flames,Edmonton Oilers,1.68,2.22,,,,,,,,,,
+2025-12-23,,Vancouver Canucks,San Jose Sharks,,,,,,,,,,,,
+2025-12-23,,Vegas Golden Knights,Colorado Avalanche,,,,,,,,,,,,
+2025-12-23,,Tampa Bay Lightning,Montréal Canadiens,,,,,,,,,,,,
+2025-12-23,,Columbus Blue Jackets,New York Islanders,,,,,,,,,,,,
+2025-12-23,,Detroit Red Wings,Toronto Maple Leafs,,,,,,,,,,,,
+2025-12-23,,Chicago Blackhawks,Pittsburgh Penguins,,,,,,,,,,,,
+2025-12-23,,Seattle Kraken,Philadelphia Flyers,,,,,,,,,,,,
+2025-12-23,,Ottawa Senators,Columbus Blue Jackets,,,,,,,,,,,,
+2025-12-23,,Florida Panthers,Washington Capitals,,,,,,,,,,,,
+2025-12-23,,Carolina Hurricanes,New York Rangers,,,,,,,,,,,,
+2025-12-23,,Winnipeg Jets,Edmonton Oilers,,,,,,,,,,,,
+2025-12-23,,St. Louis Blues,Buffalo Sabres,,,,,,,,,,,,
+2025-12-23,,Colorado Avalanche,Los Angeles Kings,,,,,,,,,,,,
+2025-12-23,,Utah Mammoth,Nashville Predators,,,,,,,,,,,,
+2025-12-23,,Calgary Flames,Boston Bruins,,,,,,,,,,,,
+2025-12-23,,Vegas Golden Knights,Minnesota Wild,,,,,,,,,,,,
+2025-12-23,,Anaheim Ducks,San Jose Sharks,,,,,,,,,,,,
+2025-12-23,,Seattle Kraken,Vancouver Canucks,,,,,,,,,,,,
+2025-10-08,2025010077.0,Calgary Flames,Vancouver Canucks,1.45,2.8,-1.5,2.16,1.7,5.5,1.78,2.04,,2025-10-08T02:25:00Z,fanduel,b9cedc9c26ac9efe187afe37f7e481b2
+2025-10-08,2025010078.0,Washington Capitals,Boston Bruins,1.53,2.55,-1.5,2.34,1.61,5.5,1.91,1.91,,2025-10-08T02:25:00Z,fanduel,056e75fd47aeb5419ee5bd1a72e08bcd
+2025-10-08,2025010088.0,Vegas Golden Knights,San Jose Sharks,2.5,1.55,1.5,1.59,2.38,5.5,1.75,2.1,,2025-10-08T02:25:00Z,fanduel,95984fcf8c64c782cade4618fd8bc89d
+2025-10-08,2025020002.0,New York Rangers,Pittsburgh Penguins,7.0,1.09,1.5,1.61,2.26,2.5,2.65,1.45,,2025-10-08T02:25:00Z,fanduel,c308a7984199143ce62bfea7dc4fdcec
+2025-10-02,2025010074.0,Vegas Golden Knights,Colorado Avalanche,3.15,1.36,1.5,1.77,2.0,5.5,2.16,1.66,,2025-10-02T00:55:00Z,fanduel,d8abb05b477ce67af8bf5c27605b30b2
+2025-10-02,2025010077.0,Calgary Flames,Vancouver Canucks,15.0,1.02,3.5,2.18,1.65,7.5,1.68,2.14,,2025-10-02T00:55:00Z,fanduel,23f8df719253f169fcd05c5970fcd73c
+2025-10-02,2025010073.0,San Jose Sharks,Anaheim Ducks,1.73,2.14,-1.5,2.72,1.47,6.5,1.91,1.91,,2025-10-02T00:55:00Z,fanduel,efeffa1a1b00ba956adc6a98937b50ac
+2025-10-02,2025010075.0,Seattle Kraken,Edmonton Oilers,1.58,2.42,-1.5,2.46,1.56,5.5,1.91,1.91,,2025-10-02T00:55:00Z,fanduel,6ca932a6b55383258e4565c7c2a01caf
+2025-10-07,2025020002.0,New York Rangers,Pittsburgh Penguins,7.0,1.09,1.5,1.61,2.26,2.5,2.65,1.45,,2025-10-07T23:55:00Z,fanduel,c308a7984199143ce62bfea7dc4fdcec
+2025-10-08,2025020003.0,Los Angeles Kings,Colorado Avalanche,2.0,1.83,1.5,1.38,3.05,5.5,1.76,2.08,,2025-10-08T02:25:00Z,fanduel,e145c1e566ef8cc065863832e7e598ae
+2025-10-08,2025020004.0,Toronto Maple Leafs,Montréal Canadiens,1.04,10.0,-1.5,2.02,1.76,5.5,1.45,2.65,,2025-10-08T23:25:00Z,fanduel,b2af0a6a7130800ba6a208d5ba0fbd91
+2025-10-08,2025020005.0,Washington Capitals,Boston Bruins,4.7,1.18,1.5,1.53,2.42,4.5,1.77,2.0,,2025-10-08T23:25:00Z,fanduel,056e75fd47aeb5419ee5bd1a72e08bcd
+2025-10-09,2025020006.0,Edmonton Oilers,Calgary Flames,1.45,2.8,-1.5,2.14,1.71,6.5,2.14,1.71,,2025-10-09T01:55:00Z,fanduel,d4139f5d4bdbf4ac808ddb8c25293eee
+2025-10-09,2025020007.0,Vegas Golden Knights,Los Angeles Kings,1.49,2.68,-1.5,2.24,1.66,5.5,1.72,2.12,,2025-10-09T01:55:00Z,fanduel,d41c1327e68649815397cc566432adaf
+2025-10-09,2025020008.0,Boston Bruins,Chicago Blackhawks,1.74,2.06,,,,,,,,2025-10-09T22:55:00Z,fanduel,214b25ac0c4cf6656774eef6a1216b0f
+2025-10-09,2025020011.0,Tampa Bay Lightning,Ottawa Senators,1.77,2.02,-1.5,11.0,1.01,,,,,2025-10-09T22:55:00Z,fanduel,1125449317578a64e6c65e2a2fd90d60
+2025-10-09,2025020012.0,Florida Panthers,Philadelphia Flyers,1.02,13.0,-1.5,1.91,1.85,,,,,2025-10-09T22:55:00Z,fanduel,7e8592f811bd3b6550a23d39deb23d16
+2025-10-09,2025020013.0,Pittsburgh Penguins,New York Islanders,1.04,10.0,-1.5,2.08,1.71,,,,,2025-10-09T22:55:00Z,fanduel,454c2d55e6e6104f4032ec484e3e8429
+2025-10-09,2025020014.0,Carolina Hurricanes,New Jersey Devils,1.1,6.6,-1.5,1.96,1.8,6.5,1.82,1.94,,2025-10-09T22:55:00Z,fanduel,ce238490854db2b6d09506cf4865d7f7
+2025-10-09,2025020015.0,St. Louis Blues,Minnesota Wild,,,4.5,1.41,2.82,5.5,1.68,2.12,,2025-10-09T23:55:00Z,fanduel,78a46c0500babacf2172d1d745324212
+2025-10-09,2025020016.0,Nashville Predators,Columbus Blue Jackets,1.87,1.9,-1.5,4.4,1.19,4.5,1.85,1.91,,2025-10-09T23:55:00Z,fanduel,b39c832aa81ba25a82cfeec73fda0d3a
+2025-10-09,2025020017.0,Winnipeg Jets,Dallas Stars,3.85,1.25,1.5,1.68,2.12,5.5,2.42,1.53,,2025-10-09T23:55:00Z,fanduel,8e1335c2d7944ff220aceef403af9730
+2025-10-10,2025020018.0,Colorado Avalanche,Utah Mammoth,1.23,4.1,-1.5,1.66,2.16,5.5,1.96,1.8,,2025-10-10T00:55:00Z,fanduel,07442b758a313c44922fb411dfe0f0b3
+2025-10-10,2025020019.0,Vancouver Canucks,Calgary Flames,1.51,2.62,-1.5,2.3,1.63,5.5,1.91,1.91,,2025-10-10T01:55:00Z,fanduel,b9cedc9c26ac9efe187afe37f7e481b2
+2025-10-10,2025020020.0,San Jose Sharks,Vegas Golden Knights,2.76,1.47,1.5,1.69,2.18,6.5,1.95,1.87,,2025-10-10T01:55:00Z,fanduel,95984fcf8c64c782cade4618fd8bc89d
+2025-10-10,2025020021.0,Seattle Kraken,Anaheim Ducks,1.79,2.05,-1.5,2.86,1.43,6.5,2.06,1.77,,2025-10-10T01:55:00Z,fanduel,54438ae3332aaff1c67bfec0e7607daa
+2025-10-11,2025020024.0,Boston Bruins,Buffalo Sabres,1.04,13.0,,,,,,,,2025-10-11T22:55:00Z,draftkings,6769658ccc2457bb8bec22ec695fcf29
+2025-10-11,2025020025.0,Detroit Red Wings,Toronto Maple Leafs,1.09,7.5,,,,,,,,2025-10-11T22:55:00Z,draftkings,5ce5fe1bf03e872f02f185bbc354bf7e
+2025-10-11,2025020026.0,Tampa Bay Lightning,New Jersey Devils,23.0,1.01,,,,,,,,2025-10-11T22:55:00Z,draftkings,77375af6e5038e98d2c4317d4f40d536
+2025-10-11,2025020027.0,Florida Panthers,Ottawa Senators,,,-5.5,6.8,1.09,7.5,3.6,1.27,,2025-10-11T22:55:00Z,fanduel,3a28de4cc419169603ce7794691af665
+2025-10-11,2025020028.0,New York Islanders,Washington Capitals,26.0,1.0,2.5,2.3,1.59,7.5,2.88,1.39,,2025-10-11T22:55:00Z,fanduel,e2f654e383bb6239254b155fa1b35a68
+2025-10-11,2025020030.0,Carolina Hurricanes,Philadelphia Flyers,1.8,1.98,,,,,,,,2025-10-11T22:55:00Z,fanduel,9de61d0ab8eed246989e88d95776d6f7
+2025-10-11,2025020031.0,Chicago Blackhawks,Montréal Canadiens,2.04,1.76,,,,,,,,2025-10-11T22:55:00Z,fanduel,402ba967c170e07b4bf624de8b58e84e
+2025-10-11,2025020032.0,Nashville Predators,Utah Mammoth,1.26,3.8,-1.5,2.2,1.64,5.5,2.54,1.49,,2025-10-11T23:55:00Z,fanduel,e73a3be5fbc79d4940290ccf3e7298d8
+2025-10-11,2025020033.0,Minnesota Wild,Columbus Blue Jackets,1.72,2.08,-1.5,3.9,1.24,6.5,1.64,2.2,,2025-10-11T23:55:00Z,fanduel,6801301c20521b6ee2800036c0c1b79d
+2025-10-12,2025020034.0,Colorado Avalanche,Dallas Stars,2.54,1.5,1.5,1.56,2.36,5.5,2.22,1.62,,2025-10-12T00:55:00Z,fanduel,2f485ed4ddb2f5e28254a643e6da2ba5
+2025-10-12,2025020035.0,Edmonton Oilers,Vancouver Canucks,1.59,2.4,-1.5,2.4,1.58,6.5,2.08,1.76,,2025-10-12T01:55:00Z,fanduel,037fafddf5aaac4631a01ee78d8b89dc
+2025-10-12,2025020036.0,San Jose Sharks,Anaheim Ducks,2.12,1.75,1.5,1.45,2.76,6.5,1.88,1.94,,2025-10-12T01:55:00Z,fanduel,e67f7846dd2871095bc098ee432ac0e8
+2025-10-12,2025020037.0,Seattle Kraken,Vegas Golden Knights,2.62,1.51,1.5,1.62,2.3,6.5,2.08,1.77,,2025-10-12T01:55:00Z,fanduel,35cdbbb93d1277763e1ecb54c5f38a99
+2025-10-12,2025020038.0,New York Rangers,Washington Capitals,1.95,1.88,1.5,1.38,3.05,5.5,1.71,2.14,,2025-10-12T22:55:00Z,fanduel,5428a99b677a398455d0acf4a04894ec
+2025-10-13,2025020044.0,Philadelphia Flyers,Florida Panthers,1.42,2.8,-1.5,2.35,1.57,4.5,1.65,2.2,,2025-10-13T22:55:00Z,draftkings,f3c2ab41fb977c175e246523b679503b
+2025-10-13,2025020045.0,Columbus Blue Jackets,New Jersey Devils,3.3,1.32,1.5,1.76,2.02,4.5,1.56,2.34,,2025-10-13T22:55:00Z,fanduel,c0058061f990b7ee51d201b455037ee6
+2025-10-13,2025020046.0,Vancouver Canucks,St. Louis Blues,2.82,1.43,1.5,1.61,2.25,5.5,2.5,1.51,,2025-10-13T22:55:00Z,fanduel,14e9bc3f5ca5244fdba3e1feea59e246
+2025-10-14,2025020047.0,Minnesota Wild,Los Angeles Kings,1.9,1.87,1.5,1.31,3.3,5.5,2.46,1.52,,2025-10-14T00:25:00Z,fanduel,b3b5b742d90bb849628ba5c135d04c6b
+2025-10-14,2025020048.0,Chicago Blackhawks,Utah Mammoth,2.38,1.6,1.5,1.56,2.46,5.5,1.71,2.14,,2025-10-14T00:25:00Z,fanduel,3c1a5e7e1eb76134ae3145580f02392f
+2025-10-15,2025020053.0,Calgary Flames,Vegas Golden Knights,1.23,4.0,-1.5,1.74,2.04,5.5,2.16,1.66,,2025-10-15T01:25:00Z,fanduel,9c2f0968433e12466393a6401a74267a
+2025-10-15,2025020054.0,Dallas Stars,Minnesota Wild,1.25,3.85,-1.5,1.71,2.08,5.5,1.93,1.83,,2025-10-15T01:25:00Z,fanduel,41956b44755f254f395d2cdf8c638d24
+2025-10-15,2025020055.0,San Jose Sharks,Carolina Hurricanes,3.15,1.36,1.5,1.82,1.94,5.5,1.88,1.87,,2025-10-15T02:25:00Z,fanduel,3ff798ac94cb9dcf0f6822ccda9f1740
+2025-10-15,2025020056.0,Anaheim Ducks,Pittsburgh Penguins,1.69,2.2,-1.5,2.68,1.48,6.5,2.04,1.78,,2025-10-15T02:25:00Z,fanduel,277425c9e6616b762a1d7aeeff793398
+2025-10-15,2025020057.0,Buffalo Sabres,Ottawa Senators,1.0,26.0,-3.5,2.62,1.47,12.5,1.62,2.22,,2025-10-15T22:55:00Z,fanduel,f908ce3aeda3f87247e12122a4207213
+2025-10-15,2025020058.0,Detroit Red Wings,Florida Panthers,1.18,4.7,-1.5,2.36,1.56,4.5,1.69,2.1,,2025-10-15T22:55:00Z,fanduel,3bed840047c9799aea8aa7d7113bff5a
+2025-10-16,2025020059.0,St. Louis Blues,Chicago Blackhawks,1.4,3.02,-1.5,1.98,1.83,5.5,1.75,2.1,,2025-10-16T01:25:00Z,fanduel,aa90e33f4a0d413e3dedb79489a5c524
+2025-10-16,2025020060.0,Utah Mammoth,Calgary Flames,1.43,2.9,-1.5,2.06,1.77,6.5,2.14,1.71,,2025-10-16T01:25:00Z,fanduel,4f03f1a14290f118428723b3a5fdc5ca
+2025-10-16,2025020062.0,Montréal Canadiens,Nashville Predators,1.87,1.93,,,,,,,,2025-10-16T22:55:00Z,fanduel,01797325354f5411aa4ad087c20613a5
+2025-10-16,2025020063.0,Ottawa Senators,Seattle Kraken,1.85,1.93,,,,,,,,2025-10-16T22:55:00Z,fanduel,9afb952bec589b46070f0beda141b2ab
+2025-10-16,2025020065.0,New York Islanders,Edmonton Oilers,2.14,1.68,1.5,1.11,6.1,5.5,2.65,1.45,,2025-10-16T22:55:00Z,fanduel,78197d0ceffa52fb188805fb5457ed0e
+2025-10-16,2025020068.0,Dallas Stars,Vancouver Canucks,6.6,1.1,2.5,1.6,2.28,8.5,1.91,1.85,,2025-10-16T23:55:00Z,fanduel,466ba2acd2fbdfa10c76651dad4f4228
+2025-10-17,2025020069.0,Vegas Golden Knights,Boston Bruins,1.43,2.9,-1.5,2.04,1.78,6.5,2.1,1.75,,2025-10-17T01:55:00Z,fanduel,78f98a38e01d4a92cb5b792b7baa7916
+2025-10-17,2025020070.0,Anaheim Ducks,Carolina Hurricanes,2.55,1.53,1.5,1.62,2.3,6.5,1.96,1.85,,2025-10-17T01:55:00Z,fanduel,73f5bd64a55ce1e9ddb95a6fc9440ef0
+2025-10-17,2025020071.0,Los Angeles Kings,Pittsburgh Penguins,1.5,2.64,-1.5,2.18,1.69,6.5,2.0,1.82,,2025-10-17T01:55:00Z,fanduel,6693dc7d4bed7f8d27015347e78bc53c
+2025-10-17,2025020072.0,Detroit Red Wings,Tampa Bay Lightning,1.28,3.6,-1.5,2.18,1.65,3.5,2.46,1.52,,2025-10-17T22:55:00Z,fanduel,3e964a82ef6e4b6ad4ecfb5fbc9ae842
+2025-10-17,2025020073.0,Washington Capitals,Minnesota Wild,1.23,4.0,-1.5,2.12,1.68,5.5,2.58,1.48,,2025-10-17T22:55:00Z,fanduel,a8d495bd140d736102da569051bcc8f0
+2025-10-18,2025020074.0,Chicago Blackhawks,Vancouver Canucks,2.02,1.77,1.5,1.38,2.88,5.5,2.0,1.77,,2025-10-18T00:25:00Z,fanduel,2511f0c9558b833275c4d6c5c8d300f7
+2025-10-18,2025020075.0,Utah Mammoth,San Jose Sharks,1.38,3.15,-1.5,1.94,1.88,6.5,2.0,1.82,,2025-10-18T00:55:00Z,fanduel,df2cedc18c84b20290375b06cfb91c5e
+2025-10-18,2025020079.0,Toronto Maple Leafs,Seattle Kraken,1.76,2.04,,,,,,,,2025-10-18T22:55:00Z,fanduel,356ca8f228df0c200cf61a26787b0ec2
+2025-10-18,2025020080.0,Montréal Canadiens,New York Rangers,9.3,1.05,1.5,1.62,2.22,,,,,2025-10-18T22:55:00Z,fanduel,3916b4a30844dff777e70ee7ac2b5762
+2025-10-18,2025020081.0,Philadelphia Flyers,Minnesota Wild,1.9,1.87,,,,,,,,2025-10-18T22:55:00Z,fanduel,f0cfd9aed7eefe9b8e52b100926960e8
+2025-10-18,2025020082.0,Columbus Blue Jackets,Tampa Bay Lightning,1.05,9.3,-1.5,2.2,1.64,5.5,1.48,2.58,,2025-10-18T22:55:00Z,fanduel,d0ced914432f93eefc741d2fdf187d9a
+2025-10-18,2025020084.0,Winnipeg Jets,Nashville Predators,,,-3.5,2.92,1.38,3.5,2.0,1.77,,2025-10-18T22:55:00Z,fanduel,8d2236b650035535ddb9ee5c86e8af15
+2025-10-19,2025020085.0,Colorado Avalanche,Boston Bruins,1.16,5.0,-2.5,2.12,1.68,7.5,2.06,1.72,,2025-10-19T00:55:00Z,fanduel,943de8ccf548124140424cdeaffdd3a5
+2025-10-19,2025020086.0,Los Angeles Kings,Carolina Hurricanes,5.7,1.13,2.5,1.85,1.91,6.5,2.08,1.71,,2025-10-19T00:55:00Z,fanduel,cd3aacec728d566548b3307a601772c3
+2025-10-19,2025020087.0,Vegas Golden Knights,Calgary Flames,1.42,2.95,-1.5,2.04,1.78,6.5,2.1,1.75,,2025-10-19T01:55:00Z,fanduel,3110a782c7a5497f4d90523554fa3b09
+2025-10-19,2025020088.0,San Jose Sharks,Pittsburgh Penguins,2.4,1.59,1.5,1.59,2.38,6.5,1.93,1.89,,2025-10-19T01:55:00Z,fanduel,62ca693193ce0180eb3db4dafdb38551
+2025-10-19,2025020091.0,Chicago Blackhawks,Anaheim Ducks,2.08,1.77,1.5,1.43,2.84,6.5,2.0,1.82,,2025-10-19T22:55:00Z,fanduel,d8f30cd7c62ce02594391ec1e9f2766d
+2025-10-19,2025020092.0,Utah Mammoth,Boston Bruins,1.44,2.84,-1.5,2.12,1.72,5.5,1.7,2.16,,2025-10-19T22:55:00Z,fanduel,6f250418c7180d9780787adad6945c79
+2025-10-20,2025020093.0,New York Rangers,Minnesota Wild,10.0,1.04,1.5,1.65,2.18,,,,,2025-10-20T22:55:00Z,fanduel,0863077bd480a815ae791d5c2aba30ba
+2025-10-20,2025020094.0,Philadelphia Flyers,Seattle Kraken,,,-3.5,6.0,1.12,,,,,2025-10-20T22:55:00Z,fanduel,30d2f142d3ed7de4cd55002fca717446
+2025-10-20,2025020095.0,Montréal Canadiens,Buffalo Sabres,1.12,6.0,-1.5,1.85,1.91,4.5,1.52,2.46,,2025-10-20T22:55:00Z,fanduel,aa99affa621137e996aadeeaec32561a
+2025-10-21,2025020096.0,Calgary Flames,Winnipeg Jets,2.2,1.65,1.5,1.41,2.78,5.5,2.18,1.65,,2025-10-21T01:25:00Z,fanduel,4ed5d7ea15b769ccd45f4274e82fbe51
+2025-10-21,2025020097.0,Vegas Golden Knights,Carolina Hurricanes,1.9,1.93,-1.5,3.1,1.38,6.5,2.1,1.75,,2025-10-21T01:55:00Z,fanduel,acd1ada9548dbaaa1a626218a5fd8ddb
+2025-10-21,2025020100.0,New York Islanders,San Jose Sharks,1.05,9.3,-1.5,1.93,1.83,8.5,2.65,1.45,,2025-10-21T22:55:00Z,fanduel,50418f6a6a923c3081a8c25760e40f1c
+2025-10-21,2025020103.0,Boston Bruins,Florida Panthers,1.88,1.88,-1.5,6.1,1.11,5.5,2.08,1.71,,2025-10-21T22:55:00Z,fanduel,6e89d883b5fcdcc5a0f1af7803217510
+2025-10-21,2025020104.0,St. Louis Blues,Los Angeles Kings,3.6,1.28,1.5,1.61,2.25,3.5,2.72,1.43,,2025-10-21T23:55:00Z,fanduel,f67f824bd4b3622f1ea658c857ab49e8
+2025-10-21,2025020105.0,Nashville Predators,Anaheim Ducks,7.3,1.08,2.5,1.65,2.18,8.5,1.91,1.85,,2025-10-21T23:55:00Z,fanduel,f9a2995dc7bc13cf15a6d21421d3ddd8
+2025-10-21,2025020106.0,Dallas Stars,Columbus Blue Jackets,2.8,1.43,1.5,1.45,2.62,5.5,2.26,1.61,,2025-10-21T23:55:00Z,fanduel,63b2b2394de36d89f516b7e3de1ebcee
+2025-10-22,2025020107.0,Utah Mammoth,Colorado Avalanche,2.2,1.69,1.5,1.48,2.68,5.5,1.76,2.08,,2025-10-22T01:55:00Z,fanduel,d393230d94ed306c60a5b0a20cf759c5
+2025-10-22,2025020108.0,New Jersey Devils,Minnesota Wild,1.1,6.6,-2.5,1.94,1.82,5.5,2.22,1.62,,2025-10-22T23:25:00Z,fanduel,85be6cabbe5a7c1b37ef733442321635
+2025-10-22,2025020109.0,Buffalo Sabres,Detroit Red Wings,1.88,1.87,1.5,1.3,3.4,4.5,1.85,1.91,,2025-10-22T23:25:00Z,fanduel,8be67b17d01ebd5c59c15577a63cf024
+2025-10-23,2025020110.0,Calgary Flames,Montréal Canadiens,1.93,1.9,1.5,1.36,3.2,5.5,1.78,2.04,,2025-10-23T00:25:00Z,fanduel,56643cd0a6caf1c8599ffd162a8774e1
+2025-10-23,2025020113.0,Tampa Bay Lightning,Chicago Blackhawks,1.54,2.44,-1.5,3.8,1.25,6.5,2.26,1.61,,2025-10-23T22:40:00Z,fanduel,20d3b380e4e4f6676322734c522860d8
+2025-10-23,2025020111.0,Boston Bruins,Anaheim Ducks,1.87,1.9,-1.5,4.5,1.19,8.5,1.78,1.98,,2025-10-23T22:55:00Z,fanduel,932b60ef150e5352f2ba9f3face5237a
+2025-10-23,2025020112.0,Ottawa Senators,Philadelphia Flyers,1.29,3.5,-1.5,2.32,1.57,5.5,2.62,1.47,,2025-10-23T22:55:00Z,fanduel,a5ed925de85957193da30d32c930b087
+2025-10-23,2025020114.0,Florida Panthers,Pittsburgh Penguins,6.4,1.11,2.5,1.52,2.46,6.5,1.94,1.82,,2025-10-23T22:55:00Z,fanduel,eca8bee3b4f31a8b022209bdb7100c87
+2025-10-23,2025020115.0,New York Islanders,Detroit Red Wings,,,-4.5,1.43,2.75,6.5,1.77,2.0,,2025-10-23T22:55:00Z,fanduel,0431b93c9dcfa7d70e59152c1c012b50
+2025-10-23,2025020116.0,New York Rangers,San Jose Sharks,1.51,2.52,-1.5,3.35,1.3,10.5,1.88,1.87,,2025-10-23T22:55:00Z,fanduel,2a7d9d89888b43c204f36c59cb23d3ce
+2025-10-23,2025020117.0,St. Louis Blues,Utah Mammoth,15.0,1.02,3.5,2.14,1.68,7.5,1.66,2.16,,2025-10-23T23:55:00Z,fanduel,16309a54e490e0a665b0a51384ecab3f
+2025-10-23,2025020118.0,Nashville Predators,Vancouver Canucks,1.82,1.96,-1.5,3.4,1.3,4.5,2.08,1.71,,2025-10-23T23:55:00Z,fanduel,770232a38d5b13389bda9e01fe4c13d8
+2025-10-23,2025020120.0,Winnipeg Jets,Seattle Kraken,1.48,2.62,-1.5,2.58,1.48,3.5,1.72,2.06,,2025-10-23T23:55:00Z,fanduel,cc067617794fc76192e455801e82a608
+2025-10-24,2025020119.0,Dallas Stars,Los Angeles Kings,1.73,2.14,-1.5,2.8,1.44,5.5,1.82,2.0,,2025-10-24T00:55:00Z,fanduel,d112210944eb7e6232d81cb5936fb5e6
+2025-10-24,2025020121.0,Colorado Avalanche,Carolina Hurricanes,1.75,2.12,-1.5,2.76,1.45,5.5,1.71,2.14,,2025-10-24T00:55:00Z,fanduel,4aac5b9ad152c1637f8edbb4ebfc8509
+2025-10-24,2025020122.0,Edmonton Oilers,Montréal Canadiens,1.43,2.88,-1.5,2.14,1.71,5.5,1.72,2.12,,2025-10-24T00:55:00Z,fanduel,c7f5d69401953d66bc49c6b795d58a9a
+2025-10-24,2025020123.0,Buffalo Sabres,Toronto Maple Leafs,2.02,1.77,1.5,1.34,3.15,8.5,1.91,1.85,,2025-10-24T22:55:00Z,fanduel,d5fa6ab9525569925fadcd1427dd371f
+2025-10-24,2025020124.0,New Jersey Devils,San Jose Sharks,1.62,2.24,-1.5,2.82,1.41,5.5,2.0,1.77,,2025-10-24T22:55:00Z,fanduel,737af2b45632b39f59b3495ae8adf5a2
+2025-10-24,2025020125.0,Columbus Blue Jackets,Washington Capitals,1.82,1.96,-1.5,3.3,1.31,4.5,1.87,1.88,,2025-10-24T22:55:00Z,fanduel,7988a350f9bdbfc02bc977488e4b8fdd
+2025-10-24,2025020126.0,Winnipeg Jets,Calgary Flames,1.76,2.1,-1.5,2.84,1.43,5.5,1.82,2.0,,2025-10-24T23:55:00Z,fanduel,2bf4b633c4102c831aec83e35428395f
+2025-10-25,2025020133.0,Detroit Red Wings,St. Louis Blues,1.02,15.0,,,,,,,,2025-10-25T22:55:00Z,fanduel,d8793901189bab5c69770d81ff179ce2
+2025-10-25,2025020134.0,Pittsburgh Penguins,Columbus Blue Jackets,1.87,1.9,,,,,,,,2025-10-25T22:55:00Z,fanduel,7b676e226bff1d9cd83b40f673a613de
+2025-10-25,2025020135.0,Washington Capitals,Ottawa Senators,,,4.5,4.05,1.22,7.5,1.88,1.88,,2025-10-25T22:55:00Z,fanduel,a535b723f36a91587d074be3c62b126b
+2025-10-25,2025020136.0,Vancouver Canucks,Montréal Canadiens,9.7,1.05,1.5,1.62,2.22,,,,,2025-10-25T22:55:00Z,fanduel,0a348169196d2bef05cca90e257a94d0
+2025-10-25,2025020137.0,Nashville Predators,Los Angeles Kings,2.14,1.68,1.5,1.2,4.3,8.5,2.08,1.71,,2025-10-25T23:55:00Z,fanduel,685d118648a770b94c36471a41f5f61d
+2025-10-25,2025020138.0,Dallas Stars,Carolina Hurricanes,1.78,2.0,-1.5,4.3,1.2,6.5,1.85,1.91,,2025-10-25T23:55:00Z,fanduel,56a66e8615ea2db62992596ab8176feb
+2025-10-26,2025020139.0,Seattle Kraken,Edmonton Oilers,2.46,1.57,1.5,1.58,2.4,5.5,1.7,2.16,,2025-10-26T01:55:00Z,fanduel,7da9e6a372234f52392fc82ec59b4ee6
+2025-10-26,2025020144.0,Chicago Blackhawks,Los Angeles Kings,11.6,1.03,1.5,1.49,2.54,,,,,2025-10-26T22:55:00Z,fanduel,f4f8115252b0787cc0a364d458bb5747
+2025-10-26,2025020145.0,Nashville Predators,Dallas Stars,16.0,1.02,,,,,,,,2025-10-26T22:55:00Z,draftkings,c88cde3687cb34325f0371dbc7cd3339
+2025-10-26,2025020146.0,Calgary Flames,New York Rangers,1.06,8.5,-2.5,2.1,1.69,6.5,2.2,1.64,,2025-10-26T23:55:00Z,fanduel,d3ffae147bb2109910539e2bf37a81b1
+2025-10-27,2025020147.0,Vancouver Canucks,Edmonton Oilers,2.38,1.6,1.5,1.54,2.48,6.5,2.1,1.75,,2025-10-27T01:55:00Z,fanduel,1b7e77a7590bc224f31581552abdbc82
+2025-10-27,2025020148.0,Pittsburgh Penguins,St. Louis Blues,1.47,2.64,-1.5,2.2,1.64,8.5,1.82,1.94,,2025-10-27T23:25:00Z,fanduel,88fb64de6f462ed344a78ff34cf12ad8
+2025-10-27,2025020149.0,Ottawa Senators,Boston Bruins,1.58,2.42,-1.5,2.42,1.57,6.5,2.1,1.75,,2025-10-27T23:25:00Z,fanduel,070e04b80ccd9aa20fc233a9139be2c3
+2025-10-29,2025020157.0,Minnesota Wild,Winnipeg Jets,1.85,1.93,,,,,,,,2025-10-29T00:25:00Z,fanduel,3dc6198643c8ddb31e01c14304fe8e25
+2025-10-29,2025020158.0,St. Louis Blues,Detroit Red Wings,,,3.5,1.49,2.54,5.5,1.54,2.4,,2025-10-29T00:25:00Z,fanduel,53193e536529990181c4e174cfdea159
+2025-10-29,2025020159.0,Dallas Stars,Washington Capitals,1.17,4.9,-1.5,2.08,1.71,2.5,1.47,2.62,,2025-10-29T00:25:00Z,fanduel,25e79465dd8321237614aa895b253f58
+2025-10-29,2025020160.0,Chicago Blackhawks,Ottawa Senators,1.34,3.2,-1.5,2.46,1.51,9.5,2.46,1.52,,2025-10-29T00:25:00Z,fanduel,6283f495f1ab601a54c377dbdc195891
+2025-10-29,2025020161.0,Colorado Avalanche,New Jersey Devils,1.04,10.0,-2.5,1.77,2.0,12.5,1.77,2.0,,2025-10-29T01:25:00Z,fanduel,11e5508b4b57fb7d682e3716e7fe1663
+2025-10-29,2025020162.0,Edmonton Oilers,Utah Mammoth,2.58,1.49,1.5,1.47,2.62,8.5,1.85,1.91,,2025-10-29T01:25:00Z,fanduel,8c714426607f46128435c4cce199adc4
+2025-10-29,2025020163.0,Vancouver Canucks,New York Rangers,3.4,1.3,1.5,1.83,1.91,5.5,2.46,1.52,,2025-10-29T02:25:00Z,fanduel,d2fc8bb997a2652b66b2380a8601692c
+2025-10-29,2025020164.0,Seattle Kraken,Montréal Canadiens,2.0,1.78,1.5,1.37,2.98,5.5,2.28,1.6,,2025-10-29T02:25:00Z,fanduel,9a54e59ba534b3b385231b9f7b42204d
+2025-10-29,2025020165.0,San Jose Sharks,Los Angeles Kings,2.8,1.45,1.5,1.7,2.16,5.5,1.75,2.1,,2025-10-29T02:55:00Z,fanduel,72feeabef978e8cd0bc0d3dc9c3d73cd
+2025-10-29,2025020166.0,Columbus Blue Jackets,Toronto Maple Leafs,1.8,2.04,-1.5,2.86,1.43,6.5,1.83,1.98,,2025-10-29T23:25:00Z,fanduel,6a7789c6333c7cecc2dac98948c3d39d
+2025-10-30,2025020171.0,Carolina Hurricanes,New York Islanders,,,-3.5,4.6,1.17,,,,,2025-10-30T22:55:00Z,fanduel,6cc7e7ee3c14d0e61225ec7d59ace13e
+2025-10-30,2025020172.0,St. Louis Blues,Vancouver Canucks,1.68,2.14,-1.5,8.9,1.05,7.5,4.2,1.21,,2025-10-30T23:55:00Z,fanduel,26838a87b6960f8ae24f416efc8bb75c
+2025-10-30,2025020173.0,Minnesota Wild,Pittsburgh Penguins,3.85,1.25,1.5,1.57,2.34,4.5,1.38,2.92,,2025-10-30T23:55:00Z,fanduel,9d2dc01149fe392e245d861fcf9861e2
+2025-10-30,2025020174.0,Winnipeg Jets,Chicago Blackhawks,,,-4.5,3.35,1.3,6.5,1.77,2.0,,2025-10-30T23:55:00Z,fanduel,0a66f4ab6a30531185a4b90765166750
+2025-10-31,2025020175.0,Edmonton Oilers,New York Rangers,1.63,2.24,-1.5,3.1,1.34,5.5,2.12,1.68,,2025-10-31T00:55:00Z,fanduel,64e87ce345d26a3700d31b15ebb51ae0
+2025-10-31,2025020176.0,San Jose Sharks,New Jersey Devils,1.96,1.82,1.5,1.37,2.98,7.5,2.46,1.53,,2025-10-31T02:25:00Z,fanduel,6dfae83c6d5bdb7171014277df8145d4
+2025-10-31,2025020177.0,Los Angeles Kings,Detroit Red Wings,1.69,2.2,-1.5,2.72,1.47,5.5,1.87,1.95,,2025-10-31T02:25:00Z,fanduel,28584adade779364023ac8aadfe98b85
+2025-11-01,2025020180.0,Anaheim Ducks,Detroit Red Wings,1.75,2.12,-1.5,2.72,1.47,6.5,1.94,1.88,,2025-11-01T01:55:00Z,fanduel,136a2ecd236106e9af284f0413d58565
+2025-11-01,2025020186.0,Buffalo Sabres,Washington Capitals,1.87,1.9,,,,,,,,2025-11-01T22:55:00Z,fanduel,11589d13fb7fee615d27f2d0795c0f14
+2025-11-01,2025020187.0,Montréal Canadiens,Ottawa Senators,1.88,1.88,,,,,,,,2025-11-01T22:55:00Z,fanduel,d823f5426b4f6ada6b04ecb08ac42c46
+2025-11-01,2025020188.0,Philadelphia Flyers,Toronto Maple Leafs,,,3.5,1.38,2.92,5.5,2.08,1.71,,2025-11-01T22:55:00Z,fanduel,4e3b2d1effc32158d1fa669132029dc1
+2025-11-01,2025020190.0,Minnesota Wild,Vancouver Canucks,,,-3.5,6.5,1.1,,,,,2025-11-01T22:55:00Z,fanduel,50215e45c11cf5a425ddad77bae81b44
+2025-11-02,2025020191.0,Los Angeles Kings,New Jersey Devils,2.8,1.43,1.5,1.61,2.26,5.5,2.36,1.56,,2025-11-02T00:55:00Z,fanduel,744a6405a0b4b2c11d75c009911abd3d
+2025-11-02,2025020192.0,Edmonton Oilers,Chicago Blackhawks,1.33,3.4,-1.5,1.85,1.96,6.5,2.0,1.82,,2025-11-02T01:55:00Z,fanduel,c559ceabf70154430928d0a044c37f64
+2025-11-02,2025020193.0,Seattle Kraken,New York Rangers,2.14,1.73,1.5,1.44,2.8,5.5,2.0,1.82,,2025-11-02T01:55:00Z,fanduel,81799697ef79a72514b96bbe9d114301
+2025-11-02,2025020196.0,Philadelphia Flyers,Calgary Flames,1.83,1.96,-1.5,3.45,1.29,4.5,2.0,1.77,,2025-11-02T23:55:00Z,fanduel,f1c38b7303821310333549c5c8a22192
+2025-11-03,2025020197.0,Anaheim Ducks,New Jersey Devils,2.08,1.77,1.5,1.43,2.86,6.5,1.91,1.91,,2025-11-03T00:55:00Z,fanduel,08a62af9543c1213029d54377c103ede
+2025-11-03,2025020198.0,San Jose Sharks,Detroit Red Wings,2.64,1.5,1.5,1.68,2.22,6.5,1.88,1.94,,2025-11-03T00:55:00Z,fanduel,2f832047d0bed3e563f6871b4dab1a7c
+2025-11-04,2025020199.0,Toronto Maple Leafs,Pittsburgh Penguins,1.7,2.12,-1.5,5.1,1.15,7.5,2.04,1.72,,2025-11-04T00:25:00Z,fanduel,932265217434dfbf0c6395eb81c5c910
+2025-11-04,2025020200.0,St. Louis Blues,Edmonton Oilers,7.0,1.09,2.5,1.83,1.91,5.5,2.54,1.49,,2025-11-04T01:25:00Z,fanduel,0b1116ddf90220da2e64a69cec1c8cc9
+2025-11-04,2025020201.0,Nashville Predators,Vancouver Canucks,1.87,1.9,-1.5,3.9,1.24,5.5,2.62,1.45,,2025-11-04T01:25:00Z,fanduel,35309331b8fbe521a67b2ad78d1e7adc
+2025-11-04,2025020202.0,Seattle Kraken,Chicago Blackhawks,1.62,2.34,-1.5,2.48,1.54,5.5,1.72,2.12,,2025-11-04T02:55:00Z,fanduel,35afbe2bf41c1c0cd206098af2f039f7
+2025-11-05,2025020207.0,Dallas Stars,Edmonton Oilers,1.83,1.94,-1.5,8.5,1.06,7.5,3.45,1.29,,2025-11-05T00:55:00Z,fanduel,1c9ae1e6958a839b8c7e8d1234edd7a8
+2025-11-05,2025020208.0,Minnesota Wild,Nashville Predators,1.07,7.8,-1.5,1.93,1.83,4.5,2.08,1.71,,2025-11-05T00:55:00Z,fanduel,fc32c628e069010d30b8827ceea9cae1
+2025-11-05,2025020209.0,Colorado Avalanche,Tampa Bay Lightning,2.24,1.62,1.5,1.45,2.62,6.5,2.16,1.66,,2025-11-05T02:25:00Z,fanduel,124710e1a39104cbe8fe936e88fe59fa
+2025-11-05,2025020210.0,Vegas Golden Knights,Detroit Red Wings,1.52,2.48,-1.5,2.34,1.57,5.5,2.1,1.69,,2025-11-05T02:55:00Z,fanduel,531a96bce383b0e513a2cca13098ff3d
+2025-11-05,2025020211.0,Anaheim Ducks,Florida Panthers,1.68,2.16,-1.5,2.68,1.44,6.5,1.77,2.0,,2025-11-05T02:55:00Z,fanduel,9e46888da4ce456c17399f1ab8b14c22
+2025-11-05,2025020212.0,Los Angeles Kings,Winnipeg Jets,1.75,2.12,-1.5,2.86,1.43,5.5,1.85,1.96,,2025-11-05T02:55:00Z,fanduel,11125962b29754619e3d24964027765e
+2025-11-06,2025020214.0,Washington Capitals,St. Louis Blues,,,-4.5,3.1,1.34,6.5,1.43,2.72,,2025-11-06T00:25:00Z,fanduel,3aed18b0199b2550b4cb82a4cd30ac0f
+2025-11-06,2025020215.0,Calgary Flames,Columbus Blue Jackets,1.85,1.98,-1.5,2.98,1.4,6.5,2.1,1.75,,2025-11-06T02:25:00Z,fanduel,ec927c972d18c4e211db46adae0986ce
+2025-11-06,2025020216.0,Vancouver Canucks,Chicago Blackhawks,1.66,2.26,-1.5,2.54,1.52,6.5,2.16,1.7,,2025-11-06T02:55:00Z,fanduel,187bb830408e062971282ccae9e2b6e5
+2025-11-06,2025020217.0,Seattle Kraken,San Jose Sharks,1.58,2.42,-1.5,2.4,1.58,6.5,2.08,1.76,,2025-11-06T02:55:00Z,fanduel,da5858124ffc7e10d2861a512714a476
+2025-11-06,2025020218.0,Boston Bruins,Ottawa Senators,1.9,1.87,,,,,,,,2025-11-06T23:55:00Z,fanduel,517df67af7769cbcb89c59daae6bf01e
+2025-11-06,2025020222.0,Carolina Hurricanes,Minnesota Wild,1.02,15.0,-1.5,1.88,1.87,,,,,2025-11-06T23:55:00Z,fanduel,e08f56f1823d77da27fcade02d51e258
+2025-11-06,2025020221.0,Pittsburgh Penguins,Washington Capitals,2.14,1.68,1.5,1.16,4.9,7.5,1.96,1.8,,2025-11-06T23:55:00Z,fanduel,b6a606a4dd73d3a0d05749d2c020686e
+2025-11-07,2025020223.0,Nashville Predators,Philadelphia Flyers,3.65,1.27,1.5,1.61,2.26,5.5,2.85,1.41,,2025-11-07T00:55:00Z,fanduel,4c28e7fc7fc380bd2b04530951f37dd2
+2025-11-07,2025020224.0,Dallas Stars,Anaheim Ducks,3.1,1.36,1.5,1.51,2.48,9.5,2.38,1.55,,2025-11-07T00:55:00Z,fanduel,ca33eb4fb6d87789a40d48033074c4d7
+2025-11-07,2025020225.0,Vegas Golden Knights,Tampa Bay Lightning,1.82,2.02,-1.5,2.98,1.4,6.5,2.12,1.72,,2025-11-07T02:55:00Z,fanduel,e64f7f6ec319f596f9c3f1c8138c253a
+2025-11-07,2025020226.0,Los Angeles Kings,Florida Panthers,1.91,1.91,-1.5,3.25,1.34,5.5,2.0,1.82,,2025-11-07T02:55:00Z,fanduel,51e1b02276a6a8c4933a23e28f21397f
+2025-11-07,2025020227.0,Detroit Red Wings,New York Rangers,,,3.5,1.34,3.1,,,,,2025-11-07T23:55:00Z,fanduel,30fec95005c9a4d5469f1737f9f26163
+2025-11-08,2025020229.0,Calgary Flames,Chicago Blackhawks,2.38,1.56,1.5,1.47,2.62,5.5,2.42,1.53,,2025-11-08T01:55:00Z,fanduel,069f3e230499a26e0473f3263fc664bc
+2025-11-08,2025020230.0,San Jose Sharks,Winnipeg Jets,2.68,1.49,1.5,1.68,2.2,6.5,1.98,1.85,,2025-11-08T02:55:00Z,fanduel,b999802253f77da8d3c226b211d51ee3
+2025-11-08,2025020234.0,Toronto Maple Leafs,Boston Bruins,5.0,1.16,1.5,1.52,2.46,8.5,2.04,1.74,,2025-11-08T23:55:00Z,fanduel,91eabbd88665e288570cfae948807cc0
+2025-11-08,2025020235.0,Montréal Canadiens,Utah Mammoth,1.0,36.0,-2.5,1.96,1.82,6.5,1.33,3.2,,2025-11-08T23:55:00Z,fanduel,1c4602af6904ca5a0fe5f8ccaf7e383b
+2025-11-08,2025020236.0,Tampa Bay Lightning,Washington Capitals,1.01,16.0,-1.5,2.02,1.76,5.5,1.64,2.2,,2025-11-08T23:55:00Z,fanduel,80f277fc4cbc74f040809d8f77b1b211
+2025-11-08,2025020237.0,New York Rangers,New York Islanders,,,3.5,1.65,2.2,4.5,4.0,1.24,,2025-11-08T23:55:00Z,draftkings,12736ad983930cb84f8fb3d5c39ac6d2
+2025-11-08,2025020238.0,Carolina Hurricanes,Buffalo Sabres,1.04,13.0,,,,,,,,2025-11-08T23:55:00Z,draftkings,68ee1206bec8a78054f435bad5ac9124
+2025-11-08,2025020239.0,St. Louis Blues,Seattle Kraken,1.77,2.02,,,,,,,,2025-11-08T23:55:00Z,fanduel,9bede117b8a2cd16b8ea1343c455f92f
+2025-11-09,2025020240.0,Edmonton Oilers,Colorado Avalanche,2.04,1.8,1.5,1.41,2.94,6.5,1.94,1.88,,2025-11-09T02:55:00Z,fanduel,d9ff0858abc33f15afd36eb6517d004d
+2025-11-09,2025020241.0,Vancouver Canucks,Columbus Blue Jackets,1.88,1.95,-1.5,2.98,1.4,6.5,1.96,1.85,,2025-11-09T02:55:00Z,fanduel,a53bd93ad6365f928e46bc1db78059f1
+2025-11-09,2025020242.0,Vegas Golden Knights,Anaheim Ducks,1.45,2.8,-1.5,2.06,1.77,6.5,1.82,2.0,,2025-11-09T02:55:00Z,fanduel,b10d34eaa8cc04142c8dbabcb28fd648
+2025-11-09,2025020243.0,San Jose Sharks,Florida Panthers,3.05,1.39,1.5,1.85,1.96,6.5,2.06,1.77,,2025-11-09T02:55:00Z,fanduel,f215a410809d01fbbbf9d61bc5f6cce9
+2025-11-09,2025020246.0,Toronto Maple Leafs,Carolina Hurricanes,1.98,1.8,1.5,1.09,6.8,9.5,2.68,1.44,,2025-11-09T23:55:00Z,fanduel,580678277957e27f6c938859a0556bb8
+2025-11-09,2025020247.0,Ottawa Senators,Utah Mammoth,1.0,31.0,-2.5,1.04,1.85,6.5,1.3,3.35,,2025-11-09T23:55:00Z,fanduel,d6394c6e149408b32c34b1b0a8cb6e31
+2025-11-10,2025020249.0,Minnesota Wild,Calgary Flames,1.22,4.2,-1.5,1.98,1.78,3.5,2.46,1.52,,2025-11-10T00:55:00Z,fanduel,249bb08109aecd766c8a4ff4cbd023db
+2025-11-10,2025020250.0,Vancouver Canucks,Colorado Avalanche,2.72,1.48,1.5,1.7,2.16,6.5,1.87,1.95,,2025-11-10T02:55:00Z,fanduel,270a41f8c981033cd6a15ba32ae3e80d
+2025-11-10,2025020251.0,Anaheim Ducks,Winnipeg Jets,2.15,1.72,1.5,1.47,2.72,6.5,1.94,1.88,,2025-11-10T02:55:00Z,fanduel,72c30e47fc31e546e1af72368f69196c
+2025-11-11,2025020254.0,Edmonton Oilers,Columbus Blue Jackets,1.56,2.4,-1.5,2.62,1.47,6.5,1.88,1.88,,2025-11-11T01:25:00Z,fanduel,9c306a928d9f407e4e980fcc54dd3192
+2025-11-11,2025020255.0,Vegas Golden Knights,Florida Panthers,1.78,2.06,-1.5,2.9,1.42,5.5,1.88,1.93,,2025-11-11T02:55:00Z,fanduel,cae9375c2dfdc84c610cd4a6234753c2
+2025-11-11,2025020256.0,Boston Bruins,Toronto Maple Leafs,,,-2.5,2.14,1.68,,,,,2025-11-11T23:55:00Z,fanduel,1f71adcb4cb9848b376b2e89082e3a46
+2025-11-11,2025020259.0,Carolina Hurricanes,Washington Capitals,36.0,1.0,2.5,1.62,2.22,4.5,1.41,2.82,,2025-11-11T23:55:00Z,fanduel,890f8b230a1d48f05093187787a22feb
+2025-11-12,2025020260.0,St. Louis Blues,Calgary Flames,1.23,4.1,-1.5,2.1,1.69,7.5,2.72,1.43,,2025-11-12T00:55:00Z,fanduel,6a073081b7c2a34bfe7d82caf6929120
+2025-11-12,2025020261.0,Minnesota Wild,San Jose Sharks,1.15,5.2,-1.5,1.77,2.0,3.5,2.38,1.55,,2025-11-12T00:55:00Z,fanduel,bb122a3c7699ca263d86cef2b6e4f443
+2025-11-12,2025020262.0,Colorado Avalanche,Anaheim Ducks,1.38,3.1,-1.5,1.91,1.91,6.5,1.7,2.16,,2025-11-12T02:25:00Z,fanduel,0450714813a6bf868b26716973480381
+2025-11-12,2025020263.0,Vancouver Canucks,Winnipeg Jets,2.05,1.79,1.5,1.4,2.98,5.5,1.75,2.1,,2025-11-12T02:55:00Z,fanduel,5df6af196400dc9f41ae30a8c0d551e1
+2025-11-12,2025020264.0,Seattle Kraken,Columbus Blue Jackets,1.8,2.04,-1.5,2.9,1.42,6.5,1.95,1.87,,2025-11-12T02:55:00Z,fanduel,85e29b41b391f1cdcdc5f5b0945fe362
+2025-11-13,2025020265.0,Tampa Bay Lightning,New York Rangers,31.0,1.0,3.5,1.41,2.82,10.5,1.71,2.08,,2025-11-13T00:25:00Z,fanduel,265401d91ea4878083b542bd92770478
+2025-11-13,2025020266.0,Philadelphia Flyers,Edmonton Oilers,1.98,1.8,1.5,1.18,4.6,4.5,2.06,1.72,,2025-11-13T00:25:00Z,fanduel,84b928c9d08c81782c3e1bf824ddc08b
+2025-11-13,2025020267.0,Utah Mammoth,Buffalo Sabres,1.85,1.93,-1.5,3.1,1.34,6.5,1.64,2.2,,2025-11-13T02:25:00Z,fanduel,9ec17f7cb031ec7adff10a509d2091d8
+2025-11-13,2025020268.0,Chicago Blackhawks,New Jersey Devils,2.25,1.67,1.5,1.49,2.64,6.5,2.14,1.71,,2025-11-13T02:25:00Z,fanduel,d157c598c8eb80037d6fec9dc7370f51
+2025-11-13,2025020269.0,Toronto Maple Leafs,Los Angeles Kings,1.91,1.83,,,,,,,,2025-11-13T23:55:00Z,draftkings,71f8ed63fc501e4cc1f41bf1374a132b
+2025-11-13,2025020272.0,Detroit Red Wings,Anaheim Ducks,1.0,41.0,-2.5,1.72,2.06,8.5,1.28,3.55,,2025-11-13T23:55:00Z,fanduel,80e66c71ae0bb8210d6409914d85a64a
+2025-11-13,2025020273.0,Florida Panthers,Washington Capitals,1.01,26.0,,,,,,,,2025-11-13T23:55:00Z,draftkings,63f6ab19d51b87d9727345b5e2b6044b
+2025-11-13,2025020274.0,Columbus Blue Jackets,Edmonton Oilers,1.02,14.0,-2.5,1.82,1.94,9.5,1.94,1.83,,2025-11-13T23:55:00Z,fanduel,830ae7964563d8ddb15a547f842d7767
+2025-11-14,2025020275.0,Colorado Avalanche,Buffalo Sabres,1.11,6.2,-2.5,1.85,1.91,9.5,1.87,1.88,,2025-11-14T01:55:00Z,fanduel,23fc135031dd9603a89a7cc80e01615d
+2025-11-14,2025020276.0,Calgary Flames,San Jose Sharks,1.68,2.14,-1.5,2.92,1.38,4.5,2.0,1.77,,2025-11-14T01:55:00Z,fanduel,0a1518a6bfc5928073bdc1dd14dfd8a4
+2025-11-14,2025020277.0,Vegas Golden Knights,New York Islanders,1.54,2.52,-1.5,2.3,1.62,6.5,2.04,1.78,,2025-11-14T02:55:00Z,fanduel,1ebe608cbe9d4df92bdc3afa7fecf93a
+2025-11-14,2025020278.0,Seattle Kraken,Winnipeg Jets,2.25,1.67,1.5,1.48,2.68,5.5,1.82,2.0,,2025-11-14T02:55:00Z,fanduel,956a8d0f6da00f7a78cc8fcd28d38697
+2025-11-14,2025020279.0,Carolina Hurricanes,Vancouver Canucks,2.42,1.54,1.5,1.37,2.98,7.5,2.1,1.69,,2025-11-14T23:55:00Z,fanduel,fa5454c0e130bbbedab10d4ec728a430
+2025-11-15,2025020280.0,St. Louis Blues,Philadelphia Flyers,1.3,3.4,-1.5,1.96,1.8,6.5,1.51,2.5,,2025-11-15T00:55:00Z,fanduel,98d536f23fe0f0a66c59ded977cffb49
+2025-11-15,2025020282.0,Utah Mammoth,New York Islanders,1.45,2.8,-1.5,2.12,1.72,6.5,1.91,1.91,,2025-11-15T01:55:00Z,fanduel,72180e4b3e2d377503208afa470d75a0
+2025-11-15,2025020285.0,Montréal Canadiens,Boston Bruins,8.5,1.06,1.5,1.54,2.4,,,,,2025-11-15T23:55:00Z,fanduel,b287e6951f76dbeec045d3274c43ea9b
+2025-11-15,2025020287.0,Detroit Red Wings,Buffalo Sabres,1.68,2.14,,,,,,,,2025-11-15T23:55:00Z,fanduel,9c3f8a95bd3d55758a19a1cb4ec45491
+2025-11-15,2025020288.0,Washington Capitals,New Jersey Devils,1.85,1.93,,,,,,,,2025-11-15T23:55:00Z,fanduel,b58ef094c3b971b94437813fa0b6566a
+2025-11-15,2025020289.0,Carolina Hurricanes,Edmonton Oilers,1.88,1.88,,,,,,,,2025-11-15T23:55:00Z,fanduel,fcf54317e90b6e3ddcd32aaf5f0c3ccc
+2025-11-15,2025020290.0,Columbus Blue Jackets,New York Rangers,1.88,1.88,,,,,,,,2025-11-15T23:55:00Z,fanduel,34a38cd75a4ce1cc4c52b29b3ef22f34
+2025-11-15,2025020291.0,Chicago Blackhawks,Toronto Maple Leafs,1.05,9.7,-1.5,2.16,1.66,5.5,1.49,2.54,,2025-11-15T23:55:00Z,fanduel,fce1c6da8d0b906cf072160af94aba4f
+2025-11-16,2025020292.0,St. Louis Blues,Vegas Golden Knights,36.0,1.0,3.5,1.76,2.02,4.5,1.53,2.42,,2025-11-16T00:55:00Z,fanduel,5185c5e3dbf89c7672d530ee8d5efa41
+2025-11-16,2025020293.0,Dallas Stars,Philadelphia Flyers,1.0,36.0,-3.5,2.25,1.61,4.5,1.62,2.22,,2025-11-16T00:55:00Z,fanduel,ed87a6c3797e09061eadbb9afabb5e2a
+2025-11-16,2025020294.0,Calgary Flames,Winnipeg Jets,2.08,1.77,1.5,1.41,2.94,5.5,1.83,1.98,,2025-11-16T02:55:00Z,fanduel,c5f28fdf1e7334bccd8265b5825c8644
+2025-11-16,2025020295.0,Seattle Kraken,San Jose Sharks,1.64,2.3,-1.5,2.54,1.52,5.5,1.82,2.0,,2025-11-16T02:55:00Z,fanduel,674a2df059db4dcb90e6e27e4a238846
+2025-11-16,2025020298.0,Minnesota Wild,Vegas Golden Knights,1.87,1.9,,,,,,,,2025-11-16T22:55:00Z,fanduel,0e816996aa7876b68ed6b24c6195dab4
+2025-11-16,2025020299.0,New York Rangers,Detroit Red Wings,1.78,2.0,-1.5,4.4,1.19,4.5,1.96,1.8,,2025-11-16T23:55:00Z,fanduel,dc8fe7703fbbfaa98efed9bfab56a279
+2025-11-17,2025020300.0,Colorado Avalanche,New York Islanders,1.38,3.1,-1.5,1.94,1.88,6.5,1.93,1.89,,2025-11-17T01:55:00Z,fanduel,fc8b2907a1c4432cff98613bf538c2d6
+2025-11-17,2025020301.0,Boston Bruins,Carolina Hurricanes,,,2.5,2.06,1.72,2.5,1.38,2.92,,2025-11-17T23:55:00Z,fanduel,6163923c75ccb4b63b81a9da88c5383f
+2025-11-17,2025020303.0,Florida Panthers,Vancouver Canucks,,,-2.5,2.0,1.77,,,,,2025-11-17T23:55:00Z,fanduel,a05fc26e6fd5d6f212d550234fb8bbf3
+2025-11-17,2025020305.0,Columbus Blue Jackets,Montréal Canadiens,1.17,4.9,-1.5,2.2,1.64,6.5,1.56,2.36,,2025-11-17T23:55:00Z,fanduel,72b652d1685844741164b7b4ef3ac292
+2025-11-18,2025020306.0,Anaheim Ducks,Utah Mammoth,2.06,1.78,1.5,1.43,2.86,6.5,2.0,1.82,,2025-11-18T02:55:00Z,fanduel,2392382b14879de3de2792928377422b
+2025-11-18,2025020308.0,Detroit Red Wings,Seattle Kraken,1.03,11.6,-1.5,1.96,1.8,5.5,1.47,2.62,,2025-11-18T23:55:00Z,fanduel,acbb4f37e799b2022a0e20dca8a62f00
+2025-11-18,2025020309.0,Tampa Bay Lightning,New Jersey Devils,,,-3.5,1.12,5.7,6.5,2.88,1.39,,2025-11-18T23:55:00Z,fanduel,55afa01d1ca36eb6cc1184ba15130a2b
+2025-11-19,2025020310.0,Dallas Stars,New York Islanders,1.59,2.32,-1.5,3.65,1.26,4.5,1.87,1.88,,2025-11-19T00:55:00Z,fanduel,38c2607714ad9064f6e13e3dfc18a520
+2025-11-19,2025020311.0,Winnipeg Jets,Columbus Blue Jackets,1.03,10.0,-2.5,1.8,1.96,6.5,2.04,1.74,,2025-11-19T00:55:00Z,fanduel,1f556c3f198c08b6b98c8e6dad21b371
+2025-11-19,2025020312.0,Chicago Blackhawks,Calgary Flames,1.4,2.9,-1.5,2.36,1.56,4.5,1.88,1.87,,2025-11-19T00:55:00Z,fanduel,8cdf01ab36798f37e2d3333e4cc0c278
+2025-11-19,2025020313.0,Vegas Golden Knights,New York Rangers,1.77,2.08,-1.5,2.9,1.43,5.5,1.82,2.0,,2025-11-19T02:55:00Z,fanduel,2e3b25e5ce0918896adbb48636bad71e
+2025-11-19,2025020314.0,San Jose Sharks,Utah Mammoth,2.12,1.75,1.5,1.45,2.76,6.5,2.0,1.82,,2025-11-19T02:55:00Z,fanduel,8b9eb8afec98d44d152bd040a4bc718f
+2025-11-20,2025020316.0,Buffalo Sabres,Calgary Flames,3.8,1.26,1.5,1.52,2.46,6.5,1.4,2.85,,2025-11-20T00:25:00Z,fanduel,85e0c6534ca732e9ce47e114f9c16cee
+2025-11-20,2025020317.0,Minnesota Wild,Carolina Hurricanes,2.5,1.55,1.5,1.6,2.36,6.5,2.04,1.78,,2025-11-20T02:25:00Z,fanduel,1798d5d182480a49bdb6f284a10e171c
+2025-11-20,2025020318.0,Anaheim Ducks,Boston Bruins,1.55,2.5,-1.5,2.32,1.62,6.5,2.0,1.82,,2025-11-20T02:55:00Z,fanduel,28b4a90a54a42431709d3831ccdf166e
+2025-11-20,2025020319.0,Toronto Maple Leafs,Columbus Blue Jackets,1.85,1.93,,,,,,,,2025-11-20T23:55:00Z,fanduel,fada3121c5e0cb9ba6fff552d43ffc96
+2025-11-20,2025020320.0,Montréal Canadiens,Washington Capitals,41.0,1.0,,,,,,,,2025-11-20T23:55:00Z,draftkings,a796fd73eb237f89885826fd14e8abeb
+2025-11-20,2025020321.0,Detroit Red Wings,New York Islanders,,,4.5,8.9,1.05,,,,,2025-11-20T23:55:00Z,fanduel,8a22b7924bea68b6761edbb59484e07f
+2025-11-20,2025020324.0,Philadelphia Flyers,St. Louis Blues,1.88,1.88,,,,,,,,2025-11-20T23:55:00Z,fanduel,5522fb1a10f5c187605df6ddb50c2741
+2025-11-20,2025020322.0,Tampa Bay Lightning,Edmonton Oilers,3.8,1.26,1.5,1.57,2.34,2.5,1.38,2.95,,2025-11-20T23:55:00Z,fanduel,e1b8715f5a766a496a772b078b063d8e
+2025-11-21,2025020325.0,Chicago Blackhawks,Seattle Kraken,1.05,9.7,-2.5,1.98,1.78,4.5,2.26,1.61,,2025-11-21T00:55:00Z,fanduel,5d535e69f2f5fa2be6f6fbe12fb4eaac
+2025-11-21,2025020326.0,Colorado Avalanche,New York Rangers,1.52,2.48,-1.5,2.54,1.49,6.5,1.91,1.85,,2025-11-21T01:55:00Z,fanduel,d662f149c37f482147c5e724e9ae5b53
+2025-11-21,2025020327.0,Utah Mammoth,Vegas Golden Knights,1.9,1.87,1.5,1.28,3.5,4.5,2.06,1.72,,2025-11-21T01:55:00Z,fanduel,006b1675167b3910a0b7d18686b6b25f
+2025-11-21,2025020328.0,Vancouver Canucks,Dallas Stars,2.25,1.67,1.5,1.52,2.56,6.5,1.95,1.87,,2025-11-21T02:55:00Z,fanduel,be124f7540029fb3ae7418fddac0b13f
+2025-11-21,2025020329.0,Anaheim Ducks,Ottawa Senators,2.18,1.7,1.5,1.48,2.68,6.5,2.04,1.78,,2025-11-21T02:55:00Z,fanduel,be2bee10632ca2f750181680bf7259b9
+2025-11-21,2025020330.0,San Jose Sharks,Los Angeles Kings,2.4,1.59,1.5,1.54,2.48,5.5,1.82,2.0,,2025-11-21T02:55:00Z,fanduel,9cb2d13cab0ff84fecb32fa6580973f7
+2025-11-22,2025020333.0,Winnipeg Jets,Carolina Hurricanes,6.2,1.11,1.5,1.76,2.02,8.5,1.83,1.93,,2025-11-22T00:55:00Z,fanduel,ab53cd83a77bf98680a2e0b12142e779
+2025-11-22,2025020334.0,Los Angeles Kings,Boston Bruins,1.52,2.58,-1.5,2.34,1.61,5.5,1.85,1.96,,2025-11-22T03:25:00Z,fanduel,8ab28f816f034cdaa48ac9577f5b1f02
+2025-11-22,2025020337.0,Montréal Canadiens,Toronto Maple Leafs,,,-3.5,2.58,1.48,5.5,1.68,2.12,,2025-11-22T23:55:00Z,fanduel,78661562c5d0992f5b4bcc72e7f75a99
+2025-11-22,2025020339.0,Philadelphia Flyers,New Jersey Devils,,,-3.5,5.7,1.12,,,,,2025-11-22T23:55:00Z,fanduel,af70cd68caca3ba576a311cbd32eb558
+2025-11-22,2025020340.0,Pittsburgh Penguins,Seattle Kraken,1.87,1.9,,,,,,,,2025-11-22T23:55:00Z,fanduel,0597ec3c6c79795e9971a2377a51af2a
+2025-11-22,2025020341.0,Washington Capitals,Tampa Bay Lightning,,,2.5,1.71,2.08,8.5,1.43,2.72,,2025-11-22T23:55:00Z,fanduel,855f54f33b3079bccc63ac7e2eedd7b0
+2025-11-22,2025020342.0,San Jose Sharks,Ottawa Senators,10.0,1.04,1.5,1.71,2.08,5.5,1.51,2.5,,2025-11-22T23:55:00Z,fanduel,6a5b516c249c1cf5446b29d5df23276f
+2025-11-23,2025020343.0,Nashville Predators,Colorado Avalanche,5.0,1.16,1.5,1.98,1.78,3.5,2.54,1.49,,2025-11-23T00:55:00Z,fanduel,97d808e1de50ff886c418b12fcf90b55
+2025-11-23,2025020344.0,Utah Mammoth,New York Rangers,1.72,2.08,-1.5,3.1,1.34,6.5,2.1,1.69,,2025-11-23T01:55:00Z,fanduel,7563384659773a4d1ce5be3338e992cb
+2025-11-23,2025020345.0,Calgary Flames,Dallas Stars,2.18,1.7,1.5,1.47,2.72,5.5,1.77,2.06,,2025-11-23T02:55:00Z,fanduel,e50031f50c9fa67781891d2db5195296
+2025-11-23,2025020346.0,Anaheim Ducks,Vegas Golden Knights,2.3,1.64,1.5,1.53,2.52,6.5,2.04,1.78,,2025-11-23T02:55:00Z,fanduel,271216cbd5bce5e847ead61cd054e3df
+2025-11-23,2025020350.0,Chicago Blackhawks,Colorado Avalanche,5.0,1.16,1.5,2.0,1.77,3.5,2.28,1.6,,2025-11-23T23:55:00Z,fanduel,05976ee646504bded22b7900aa83ffe2
+2025-11-24,2025020351.0,San Jose Sharks,Boston Bruins,1.45,2.68,-1.5,2.32,1.57,5.5,2.34,1.57,,2025-11-24T00:55:00Z,fanduel,0a1dbaca1301e9f16498c5508151c951
+2025-11-24,2025020352.0,Vancouver Canucks,Calgary Flames,1.75,2.12,-1.5,2.8,1.44,6.5,2.14,1.71,,2025-11-24T01:55:00Z,fanduel,1ab28325ab9164c37591bf692f3017bf
+2025-11-24,2025020353.0,Tampa Bay Lightning,Philadelphia Flyers,1.02,12.0,-2.5,1.72,2.06,4.5,2.36,1.56,,2025-11-24T23:55:00Z,fanduel,9787348ca977b31c4e74946996ad4731
+2025-11-24,2025020354.0,New Jersey Devils,Detroit Red Wings,1.04,10.0,-2.5,1.83,1.93,8.5,2.06,1.72,,2025-11-24T23:55:00Z,fanduel,e743834c6c41ec559284bbfa5c639ed0
+2025-11-24,2025020355.0,New York Rangers,St. Louis Blues,1.76,2.04,-1.5,4.4,1.19,4.5,2.14,1.68,,2025-11-24T23:55:00Z,fanduel,6d8d86563175b40761af7b3811b72ac1
+2025-11-24,2025020356.0,Washington Capitals,Columbus Blue Jackets,,,-4.5,2.22,1.61,5.5,1.6,2.28,,2025-11-24T23:55:00Z,fanduel,2920f1d8fe5df8ae42234986c36edacc
+2025-11-25,2025020357.0,Nashville Predators,Florida Panthers,5.8,1.12,2.5,1.88,1.88,10.5,2.12,1.68,,2025-11-25T00:55:00Z,fanduel,dcbddccfa1005b850998953d92fe58c2
+2025-11-25,2025020358.0,Utah Mammoth,Vegas Golden Knights,1.91,1.91,1.5,1.36,3.2,5.5,1.76,2.08,,2025-11-25T01:55:00Z,fanduel,eabe557cb36bf288311a831806dd2003
+2025-11-25,2025020359.0,Los Angeles Kings,Ottawa Senators,1.62,2.34,-1.5,2.54,1.52,5.5,2.04,1.78,,2025-11-25T01:55:00Z,fanduel,908b7e13b66706ed495630c0f37429b6
+2025-11-26,2025020360.0,Edmonton Oilers,Dallas Stars,1.77,2.08,-1.5,2.86,1.43,5.5,1.77,2.06,,2025-11-26T01:55:00Z,fanduel,17233f3e18774f0a1544acb5e924ed87
+2025-11-26,2025020361.0,Detroit Red Wings,Nashville Predators,26.0,1.0,2.5,1.88,1.88,8.5,1.28,3.5,,2025-11-26T23:55:00Z,fanduel,09ff0091cb0e9da8391a81ced295ac0e
+2025-11-26,2025020367.0,Washington Capitals,Winnipeg Jets,1.0,31.0,-2.5,1.72,2.06,7.5,3.8,1.25,,2025-11-26T23:55:00Z,fanduel,975fe4a2226b5c8b6a793353ccb41e25
+2025-11-26,2025020368.0,Carolina Hurricanes,New York Rangers,6.75,1.08,,,,,,,,2025-11-26T23:55:00Z,mybookieag,f8c8d057b11c76a73940c09bbc605f86
+2025-11-26,2025020369.0,Columbus Blue Jackets,Toronto Maple Leafs,1.83,1.94,,,,,,,,2025-11-26T23:55:00Z,fanduel,cae7c572d4b38bab5aeda474f13c77c6
+2025-11-27,2025020370.0,Chicago Blackhawks,Minnesota Wild,1.42,2.82,-1.5,2.42,1.53,4.5,1.91,1.85,,2025-11-27T01:25:00Z,fanduel,19f788b8f77d2206e84d02c6bb1f6d2b
+2025-11-27,2025020371.0,Colorado Avalanche,San Jose Sharks,1.03,11.0,-3.5,2.3,1.59,6.5,2.06,1.72,,2025-11-27T02:25:00Z,fanduel,5788e3c35f3424103cc6b6a1577a27ef
+2025-11-27,2025020372.0,Utah Mammoth,Montréal Canadiens,1.65,2.2,-1.5,2.75,1.43,5.5,2.26,1.61,,2025-11-27T02:25:00Z,fanduel,f1c3eac95b46f77cd2ac2cd4c70b4f1e
+2025-11-27,2025020373.0,Vegas Golden Knights,Ottawa Senators,1.55,2.5,-1.5,2.38,1.59,5.5,1.87,1.95,,2025-11-27T02:55:00Z,fanduel,f974fe52a4a6e831e99419d932c15f04
+2025-11-27,2025020374.0,Anaheim Ducks,Vancouver Canucks,1.62,2.32,-1.5,2.46,1.56,6.5,1.69,2.18,,2025-11-27T02:55:00Z,fanduel,db110ec1d1452a4b98b8605492d48d2f
+2025-11-27,2025020375.0,Seattle Kraken,Dallas Stars,2.05,1.79,1.5,1.41,2.94,5.5,1.85,1.96,,2025-11-27T02:55:00Z,fanduel,4cd86be87d336b9c01abe2cd2d0fe2ee
+2025-11-28,2025020388.0,Columbus Blue Jackets,Pittsburgh Penguins,1.71,2.1,-1.5,3.05,1.36,6.5,1.91,1.85,,2025-11-28T23:55:00Z,fanduel,a9f52ef6db5ce0a2da736b66d5acff34
+2025-11-29,2025020389.0,Chicago Blackhawks,Nashville Predators,2.0,1.83,1.5,1.4,2.98,5.5,1.77,2.06,,2025-11-29T00:55:00Z,fanduel,212f05f3cee2d92f80fa361c6aec8075
+2025-11-29,2025020390.0,Dallas Stars,Utah Mammoth,1.78,2.06,-1.5,2.86,1.43,5.5,1.76,2.08,,2025-11-29T00:55:00Z,fanduel,f3b4de6d41371bfbee46913ea0daf0c2
+2025-11-29,2025020394.0,Boston Bruins,Detroit Red Wings,2.04,1.76,,,,,,,,2025-11-29T23:55:00Z,fanduel,c36d2ae7bcba011b6a7c566664ddb03e
+2025-11-29,2025020395.0,New Jersey Devils,Philadelphia Flyers,7.8,1.07,,,,,,,,2025-11-29T23:55:00Z,fanduel,f84033b9320c58d2cb876fbae02af45e
+2025-11-29,2025020396.0,Pittsburgh Penguins,Toronto Maple Leafs,,,4.5,5.5,1.13,,,,,2025-11-29T23:55:00Z,fanduel,c13f3950e0400d8cc477798f463faeb2
+2025-11-29,2025020397.0,Nashville Predators,Winnipeg Jets,31.0,1.0,,,,6.5,1.28,3.55,,2025-11-29T23:55:00Z,fanduel,42bbc25e563dfe048cd60b2acd51a4ca
+2025-11-30,2025020398.0,St. Louis Blues,Utah Mammoth,1.26,3.8,-1.5,2.18,1.65,3.5,2.5,1.51,,2025-11-30T00:55:00Z,fanduel,11da092b022b330323d82a44a87e8e9f
+2025-11-30,2025020399.0,Minnesota Wild,Buffalo Sabres,1.23,4.1,-1.5,2.0,1.77,5.5,2.34,1.57,,2025-11-30T00:55:00Z,fanduel,d2d6a4694f3ae611886392beba97b74a
+2025-11-30,2025020400.0,Vegas Golden Knights,San Jose Sharks,1.32,3.5,-1.5,1.78,2.04,6.5,2.0,1.82,,2025-11-30T02:55:00Z,fanduel,2c0876325c587e5efffc9eefee08b76e
+2025-11-30,2025020401.0,Los Angeles Kings,Vancouver Canucks,1.59,2.4,-1.5,2.42,1.57,6.5,2.04,1.78,,2025-11-30T02:55:00Z,fanduel,0e6ad7a5bb1e9861ea08e9a54f296f3a
+2025-11-30,2025020403.0,Chicago Blackhawks,Anaheim Ducks,1.88,1.88,-1.5,6.6,1.1,7.5,2.3,1.59,,2025-11-30T20:25:00Z,fanduel,5b116d891771ebd029fb1bce9bb42f9b
+2025-11-30,2025020404.0,Carolina Hurricanes,Calgary Flames,1.44,2.72,-1.5,2.3,1.59,4.5,1.93,1.83,,2025-11-30T21:55:00Z,fanduel,622050de86d58fd0c2b01d725dc6cb9f
+2025-11-30,2025020405.0,Dallas Stars,Ottawa Senators,1.75,2.12,-1.5,2.84,1.43,5.5,1.75,2.1,,2025-11-30T22:55:00Z,fanduel,694762471be5a7ac762ad4a079383dcb
+2025-12-01,2025020406.0,New Jersey Devils,Columbus Blue Jackets,16.0,1.01,2.5,1.74,2.04,9.5,3.15,1.34,,2025-12-01T23:55:00Z,fanduel,bec9dd037dbf504a82ce2b73e7cbf129
+2025-12-01,2025020407.0,Philadelphia Flyers,Pittsburgh Penguins,,,3.5,1.3,3.15,5.5,1.95,1.55,,2025-12-01T23:55:00Z,mybookieag,6254f7192ab58b12dc30a8cbbe7c94ce
+2025-12-01,2025020408.0,Buffalo Sabres,Winnipeg Jets,,,-3.5,1.25,3.8,6.5,1.66,2.16,,2025-12-01T23:55:00Z,fanduel,18b0870d3e0dfcc54b43e08cda1aeefd
+2025-12-02,2025020409.0,St. Louis Blues,Anaheim Ducks,3.2,1.34,1.5,1.56,2.36,5.5,2.42,1.53,,2025-12-02T00:55:00Z,fanduel,eb73d21c0dc7d90997d6ca92e92ae471
+2025-12-02,2025020410.0,San Jose Sharks,Utah Mammoth,2.52,1.54,1.5,1.62,2.32,5.5,1.83,1.98,,2025-12-02T02:55:00Z,fanduel,6ae7364b8ba48aeb54053e31ec17198d
+2025-12-03,2025020416.0,Nashville Predators,Calgary Flames,,,-4.5,1.27,3.6,5.5,1.65,2.18,,2025-12-03T00:55:00Z,fanduel,55b4c12307e7f22127bed72b008447d9
+2025-12-03,2025020417.0,Colorado Avalanche,Vancouver Canucks,1.34,3.15,-1.5,2.32,1.57,5.5,2.4,1.54,,2025-12-03T01:55:00Z,fanduel,f36caffa1e75fa4370b67023e24f0bad
+2025-12-03,2025020418.0,Edmonton Oilers,Minnesota Wild,2.68,1.45,1.5,1.52,2.46,4.5,1.93,1.83,,2025-12-03T01:55:00Z,fanduel,e89d6478b14299f20836d13134160f45
+2025-12-03,2025020419.0,Vegas Golden Knights,Chicago Blackhawks,1.4,2.9,-1.5,2.18,1.65,7.5,2.06,1.72,,2025-12-03T03:25:00Z,fanduel,0449def9d9c5ffd7c991af22c5411699
+2025-12-03,2025020420.0,Los Angeles Kings,Washington Capitals,1.79,2.05,-1.5,3.05,1.38,5.5,2.06,1.77,,2025-12-03T03:25:00Z,fanduel,0cd2c713c010abe549624264e2ce097f
+2025-12-04,2025020422.0,Montréal Canadiens,Winnipeg Jets,2.06,1.74,1.5,1.19,4.4,6.5,2.08,1.71,,2025-12-04T00:25:00Z,fanduel,eb086e0eb0fe3efafae8fe8bf04c69a0
+2025-12-04,2025020423.0,Philadelphia Flyers,Buffalo Sabres,1.0,31.0,-3.5,2.75,1.43,8.5,1.82,1.94,,2025-12-04T00:25:00Z,fanduel,1e2071a1f0e4c630c396f1353b1f0921
+2025-12-04,2025020424.0,Anaheim Ducks,Utah Mammoth,1.93,1.9,1.5,1.38,3.1,6.5,1.91,1.91,,2025-12-04T02:55:00Z,fanduel,a30858294e58051dc9222d8917763901
+2025-12-04,2025020425.0,San Jose Sharks,Washington Capitals,2.28,1.65,1.5,1.52,2.56,6.5,2.1,1.75,,2025-12-04T02:55:00Z,fanduel,f57340991e86dc61f37839555eeeb8e2
+2025-12-04,2025020428.0,Tampa Bay Lightning,Pittsburgh Penguins,9.0,1.06,1.5,1.59,2.3,,,,,2025-12-04T23:55:00Z,fanduel,abf9e7287335ba53159d6e9f7c161842
+2025-12-04,2025020429.0,Florida Panthers,Nashville Predators,1.77,2.02,,,,,,,,2025-12-04T23:55:00Z,fanduel,8df950914fd9657741cd1d20a760ac74
+2025-12-04,2025020430.0,New York Islanders,Colorado Avalanche,1.0,26.0,-2.5,1.8,1.96,8.5,1.26,3.7,,2025-12-04T23:55:00Z,fanduel,fc8e3e74f4430551e8f6dabba12b253f
+2025-12-04,2025020432.0,Columbus Blue Jackets,Detroit Red Wings,1.82,1.96,-1.5,6.3,1.11,9.5,2.32,1.57,,2025-12-04T23:55:00Z,fanduel,e73aeedd2254f7993506bbacc1f27356
+2025-12-05,2025020433.0,Calgary Flames,Minnesota Wild,1.9,1.87,1.5,1.27,3.6,3.5,1.68,2.12,,2025-12-05T01:55:00Z,fanduel,378d35adf1f4f199949ab087bc77603c
+2025-12-05,2025020434.0,Edmonton Oilers,Seattle Kraken,1.08,7.3,-2.5,1.66,2.16,8.5,2.06,1.72,,2025-12-05T01:55:00Z,fanduel,bcc29a6638fc7cb484b045546ffafd61
+2025-12-05,2025020435.0,Los Angeles Kings,Chicago Blackhawks,1.45,2.8,-1.5,2.18,1.69,5.5,1.95,1.87,,2025-12-05T02:55:00Z,fanduel,d30999c1faed4d02b914cc24e586c111
+2025-12-06,2025020438.0,Dallas Stars,San Jose Sharks,1.49,2.58,-1.5,3.3,1.31,4.5,1.94,1.82,,2025-12-06T00:55:00Z,fanduel,921dae63d86e22e061d483953333e56d
+2025-12-06,2025020439.0,Vancouver Canucks,Utah Mammoth,3.3,1.32,1.5,1.82,1.94,5.5,2.3,1.59,,2025-12-06T01:55:00Z,fanduel,728f9f09acd0ee5f8f7067d9900e5d72
+2025-12-06,2025020440.0,Anaheim Ducks,Washington Capitals,2.15,1.72,1.5,1.49,2.64,6.5,1.91,1.91,,2025-12-06T02:55:00Z,fanduel,0799064ee0300a36d4266ea014871738
+2025-12-06,2025020444.0,Toronto Maple Leafs,Montréal Canadiens,1.78,2.0,,,,,,,,2025-12-06T23:55:00Z,fanduel,0d882cb2abaab69eec66bb59c5cffa3f
+2025-12-06,2025020445.0,Ottawa Senators,St. Louis Blues,8.5,1.06,1.5,1.61,2.26,3.5,1.47,2.62,,2025-12-06T23:55:00Z,fanduel,77b958a884794478a3cf8c7bff0d8f74
+2025-12-06,2025020447.0,Carolina Hurricanes,Nashville Predators,,,-3.5,7.8,1.07,9.5,4.65,1.17,,2025-12-06T23:55:00Z,fanduel,40baae77eccfde59854e201f3b1b3a66
+2025-12-06,2025020448.0,Calgary Flames,Utah Mammoth,1.02,12.0,-1.5,2.08,1.71,,,,,2025-12-06T23:55:00Z,fanduel,4395fe9005fa62c21b39ec93db4bde6f
+2025-12-07,2025020449.0,Los Angeles Kings,Chicago Blackhawks,1.54,2.42,-1.5,2.68,1.44,3.5,1.77,2.0,,2025-12-07T01:55:00Z,fanduel,dba329a897b01bdab41e51c452b74cc4
+2025-12-07,2025020450.0,Edmonton Oilers,Winnipeg Jets,1.54,2.52,-1.5,2.32,1.62,6.5,1.94,1.88,,2025-12-07T02:55:00Z,fanduel,5fd241c1301af18acfae39bea9497f0d
+2025-12-07,2025020451.0,Vancouver Canucks,Minnesota Wild,2.32,1.62,1.5,1.52,2.54,5.5,1.82,2.0,,2025-12-07T02:55:00Z,fanduel,fee4679ce0ca25ad2a1d1847337822ca
+2025-12-07,2025020452.0,Seattle Kraken,Detroit Red Wings,1.98,1.85,1.5,1.38,3.1,5.5,1.77,2.06,,2025-12-07T02:55:00Z,fanduel,de446d72a13a852b9f3d245b4151b0fb
+2025-12-07,2025020456.0,Dallas Stars,Pittsburgh Penguins,3.0,1.38,1.5,1.47,2.62,5.5,2.42,1.53,,2025-12-07T22:55:00Z,fanduel,3388fb49af335a026f595dd08af92be8
+2025-12-07,2025020457.0,Montréal Canadiens,St. Louis Blues,1.32,3.3,-1.5,2.0,1.77,7.5,2.54,1.49,,2025-12-07T23:55:00Z,fanduel,4b8e702504e8756829a68a10ec7b418c
+2025-12-07,2025020458.0,New York Rangers,Vegas Golden Knights,3.65,1.27,1.5,1.93,1.83,5.5,2.46,1.52,,2025-12-07T23:55:00Z,fanduel,02cc3e6bd0bf43875ce638751d869a5b
+2025-12-07,2025020459.0,Washington Capitals,Columbus Blue Jackets,1.58,2.34,-1.5,2.75,1.43,4.5,1.94,1.82,,2025-12-07T23:55:00Z,fanduel,00e0f9a7c3c61e25df9ab047e44864e4
+2025-12-08,2025020460.0,Anaheim Ducks,Chicago Blackhawks,1.52,2.6,-1.5,2.22,1.67,6.5,1.78,2.02,,2025-12-08T00:55:00Z,fanduel,21776aee6ef072fd014f43ee23cfa22c
+2025-12-09,2025020461.0,Toronto Maple Leafs,Tampa Bay Lightning,1.23,4.0,-1.5,2.2,1.64,3.5,3.05,1.36,,2025-12-09T00:25:00Z,fanduel,88a33bfb73048dd12e0ebe0117083ebe
+2025-12-09,2025020462.0,Utah Mammoth,Los Angeles Kings,4.9,1.17,2.5,1.64,2.2,5.5,1.66,2.16,,2025-12-09T01:55:00Z,fanduel,e7a5adee3d68615b8f62b1d79ae33a4a
+2025-12-09,2025020463.0,Calgary Flames,Buffalo Sabres,1.17,4.9,-2.5,2.14,1.68,6.5,2.0,1.77,,2025-12-09T01:55:00Z,fanduel,f80052f7c09ead246c064985b2c56526
+2025-12-09,2025020464.0,Vancouver Canucks,Detroit Red Wings,2.02,1.82,1.5,1.43,2.86,6.5,2.0,1.82,,2025-12-09T02:55:00Z,fanduel,47d5331eab5782db9165fdaec9ab1aca
+2025-12-09,2025020465.0,Seattle Kraken,Minnesota Wild,2.12,1.75,1.5,1.43,2.86,5.5,2.0,1.82,,2025-12-09T02:55:00Z,fanduel,529df50a4bbc84b6ca8d923764ea2c15
+2025-12-09,2025020466.0,Montréal Canadiens,Tampa Bay Lightning,,,5.5,1.22,4.05,7.5,1.88,1.88,,2025-12-09T23:55:00Z,fanduel,f8fe7892138aeff9022be182c799c3ed
+2025-12-09,2025020467.0,Ottawa Senators,New Jersey Devils,1.77,2.02,-1.5,5.1,1.15,7.5,1.87,1.88,,2025-12-09T23:55:00Z,fanduel,f057da4fea95022a8acd2ed301722357
+2025-12-09,2025020468.0,New York Islanders,Vegas Golden Knights,1.94,1.83,1.5,1.1,6.5,7.5,2.32,1.57,,2025-12-09T23:55:00Z,fanduel,e74f05ac83cca89784e3630ec46d1b00
+2025-12-09,2025020469.0,Philadelphia Flyers,San Jose Sharks,1.01,18.0,-2.5,1.76,2.02,5.5,2.78,1.42,,2025-12-09T23:55:00Z,fanduel,a91b6eb7cb2d102fb3b5a50d5dd1651e
+2025-12-09,2025020470.0,Pittsburgh Penguins,Anaheim Ducks,1.88,1.88,-1.5,9.8,1.04,5.5,4.1,1.22,,2025-12-09T23:55:00Z,fanduel,7977bcc7fb014e3674bcc3effd49cc5c
+2025-12-09,2025020471.0,Carolina Hurricanes,Columbus Blue Jackets,1.58,2.34,-1.5,3.45,1.29,4.5,1.82,1.94,,2025-12-09T23:55:00Z,fanduel,6f256230b5ea108e672b532dd8d9e3d6
+2025-12-10,2025020472.0,St. Louis Blues,Boston Bruins,1.32,3.3,-1.5,2.06,1.72,4.5,1.87,1.88,,2025-12-10T00:55:00Z,fanduel,2860e4bf9394acdb4bd7677fd0f36628
+2025-12-10,2025020473.0,Winnipeg Jets,Dallas Stars,15.0,1.02,3.5,1.62,2.22,6.5,2.26,1.61,,2025-12-10T00:55:00Z,fanduel,b40a566181adbcab59d2d7373ae7c995
+2025-12-10,2025020474.0,Edmonton Oilers,Buffalo Sabres,1.47,2.64,-1.5,2.16,1.66,5.5,1.74,2.04,,2025-12-10T02:25:00Z,fanduel,99c9e0e9799b5c9a671e31f51ffec139
+2025-12-10,2025020475.0,Nashville Predators,Colorado Avalanche,2.64,1.5,1.5,1.67,2.22,6.5,2.12,1.72,,2025-12-10T02:25:00Z,fanduel,5208e79d7bdc6e56bf01d823c97c9f31
+2025-12-11,2025020476.0,Chicago Blackhawks,New York Rangers,,,-3.5,2.95,1.38,4.5,2.54,1.49,,2025-12-11T00:25:00Z,fanduel,a3bcd2ca334ed3d3a01c016cc52711c4
+2025-12-11,2025020477.0,Calgary Flames,Detroit Red Wings,5.0,1.16,2.5,1.66,2.16,5.5,1.66,2.16,,2025-12-11T01:25:00Z,fanduel,202f57d6e482d0f3d3797da82db719d6
+2025-12-11,2025020478.0,Utah Mammoth,Florida Panthers,1.82,1.96,-1.5,3.4,1.3,6.5,2.08,1.71,,2025-12-11T01:55:00Z,fanduel,2be1b677ff458a1c0fb64fe5a892b279
+2025-12-11,2025020479.0,Seattle Kraken,Los Angeles Kings,2.22,1.68,1.5,1.47,2.72,5.5,1.98,1.85,,2025-12-11T02:55:00Z,fanduel,9ac3d02ca1ed3b525d8475a2b269e03e
+2025-12-11,2025020480.0,Toronto Maple Leafs,San Jose Sharks,1.77,2.02,,,,,,,,2025-12-11T23:55:00Z,fanduel,f3794a3c6fda53d1b52eb957ff74f2a0
+2025-12-11,2025020482.0,New York Islanders,Anaheim Ducks,,,-3.5,4.4,1.19,7.5,2.58,1.48,,2025-12-11T23:55:00Z,fanduel,2760808c2198fdd11e66a5ef4f65b97c
+2025-12-11,2025020483.0,Philadelphia Flyers,Vegas Golden Knights,1.96,1.82,,,,,,,,2025-12-11T23:55:00Z,fanduel,95a364939b5e31421a97db7d10ecaba7
+2025-12-11,2025020484.0,Pittsburgh Penguins,Montréal Canadiens,,,3.5,1.51,2.5,6.5,2.25,1.61,,2025-12-11T23:55:00Z,fanduel,61ba5a2da7632edd39229732706f2cb1
+2025-12-11,2025020485.0,Washington Capitals,Carolina Hurricanes,5.3,1.15,,,,,,,,2025-12-11T23:55:00Z,fanduel,572ce6de98970aa402e9f235d5b03049
+2025-12-11,2025020486.0,Columbus Blue Jackets,Ottawa Senators,41.0,1.0,,,,,,,,2025-12-11T23:55:00Z,draftkings,cd2bbd47dee0c57d5f77f7c4e6fb7d12
+2025-12-12,2025020487.0,Nashville Predators,St. Louis Blues,,,-4.5,2.54,1.49,9.5,1.62,2.22,,2025-12-12T00:55:00Z,fanduel,5af0393be00bfc1f2be561116bdd8b79
+2025-12-12,2025020488.0,Minnesota Wild,Dallas Stars,1.87,1.9,-1.5,4.9,1.16,6.5,2.02,1.76,,2025-12-12T00:55:00Z,fanduel,b869d6005a91b919cb46e704faf9ffaf
+2025-12-12,2025020489.0,Winnipeg Jets,Boston Bruins,3.35,1.31,1.5,1.55,2.38,9.5,2.36,1.56,,2025-12-12T00:55:00Z,fanduel,db7bf4daed5316308ef12dc78c2984c5
+2025-12-12,2025020491.0,Edmonton Oilers,Detroit Red Wings,1.27,3.65,-1.5,1.78,1.98,5.5,1.98,1.78,,2025-12-12T02:25:00Z,fanduel,87e6d900d4bc9d9eff42e6054ecf73e8
+2025-12-12,2025020490.0,Colorado Avalanche,Florida Panthers,1.43,2.9,-1.5,2.04,1.78,6.5,2.04,1.78,,2025-12-12T02:25:00Z,fanduel,aee3859c1e6e7628a888a25a49349e53
+2025-12-12,2025020492.0,Vancouver Canucks,Buffalo Sabres,1.91,1.91,-1.5,3.2,1.36,6.5,2.12,1.72,,2025-12-12T02:55:00Z,fanduel,b92a7c0e7c30a09f7f01fb7314edcaef
+2025-12-13,2025020493.0,St. Louis Blues,Chicago Blackhawks,1.38,3.0,-1.5,2.14,1.68,6.5,1.47,2.62,,2025-12-13T00:55:00Z,fanduel,84e0e78c8de800ec31c216342f1131d2
+2025-12-13,2025020494.0,Utah Mammoth,Seattle Kraken,1.49,2.68,-1.5,2.22,1.67,5.5,1.88,1.94,,2025-12-13T01:55:00Z,fanduel,5367c21d3bffd72dc0f15468339d0ee9
+2025-12-13,2025020500.0,New York Rangers,Montréal Canadiens,1.82,1.96,,,,,,,,2025-12-13T23:55:00Z,fanduel,3d53e20fc032b79d1239282ec7ba1878
+2025-12-13,2025020501.0,Philadelphia Flyers,Carolina Hurricanes,1.88,1.88,,,,,,,,2025-12-13T23:55:00Z,fanduel,70f973bf46e7517338db5680481fd565
+2025-12-13,2025020502.0,Columbus Blue Jackets,Vegas Golden Knights,11.0,1.03,,,,,,,,2025-12-13T23:55:00Z,fanduel,962b8f1fce9a299fb60d5df4bb7cfde7
+2025-12-13,2025020503.0,Winnipeg Jets,Washington Capitals,,,-3.5,1.1,6.5,,,,,2025-12-13T23:55:00Z,fanduel,7832f4b8abe77a0ab345b35602b8006c
+2025-12-14,2025020504.0,Chicago Blackhawks,Detroit Red Wings,,,3.5,1.68,2.14,4.5,1.49,2.54,,2025-12-14T00:55:00Z,fanduel,ca766666f06841a12ec06886ab254b86
+2025-12-14,2025020505.0,Dallas Stars,Florida Panthers,7.3,1.08,2.5,1.65,2.18,4.5,1.76,2.02,,2025-12-14T00:55:00Z,fanduel,e9eec07982e9272b26bf3540cd25eaf1
+2025-12-14,2025020506.0,Colorado Avalanche,Nashville Predators,1.11,6.4,-2.5,1.88,1.88,7.5,2.14,1.68,,2025-12-14T01:55:00Z,fanduel,72d5c92a1619d2e796389bd5e1663c9e
+2025-12-14,2025020507.0,Los Angeles Kings,Calgary Flames,1.56,2.46,-1.5,2.46,1.54,5.5,2.1,1.75,,2025-12-14T02:55:00Z,fanduel,90f00bd4a76c80ae1317398b509bbd3b
+2025-12-14,2025020510.0,Carolina Hurricanes,Philadelphia Flyers,1.8,1.98,,,,,,,,2025-12-14T21:55:00Z,fanduel,e4a5cd852dac37a7afc17aae20931147
+2025-12-14,2025020511.0,Minnesota Wild,Boston Bruins,1.0,26.0,-3.5,2.48,1.51,4.5,1.56,2.36,,2025-12-14T22:55:00Z,fanduel,191a52d57f2f406e706d896c4a431a31
+2025-12-14,2025020512.0,Montréal Canadiens,Edmonton Oilers,2.02,1.77,1.5,1.34,3.15,4.5,1.72,2.06,,2025-12-14T23:55:00Z,fanduel,4b24b5b80618c57544808ddd25d54998
+2025-12-15,2025020513.0,Seattle Kraken,Buffalo Sabres,2.08,1.77,1.5,1.43,2.86,5.5,1.71,2.12,,2025-12-15T00:55:00Z,fanduel,aae8cbc03ee50cf9312cd78d72bca9de
+2025-12-15,2025020514.0,Tampa Bay Lightning,Florida Panthers,4.6,1.19,2.5,1.66,2.16,6.5,1.98,1.78,,2025-12-15T23:55:00Z,fanduel,a39d47a325b6e68834e41beb73705e4b
+2025-12-15,2025020515.0,New York Rangers,Anaheim Ducks,1.83,1.94,-1.5,3.35,1.3,4.5,1.82,1.94,,2025-12-15T23:55:00Z,fanduel,fc5648f1088d8253a826a6fcfa9428ae
+2025-12-15,2025020516.0,Winnipeg Jets,Ottawa Senators,1.72,2.08,-1.5,2.85,1.4,5.5,2.0,1.77,,2025-12-15T23:55:00Z,fanduel,18dc3eafcb05abb5d2b89063b0d812fa
+2025-12-16,2025020517.0,St. Louis Blues,Nashville Predators,1.91,1.91,-1.5,3.1,1.38,5.5,1.82,2.0,,2025-12-16T00:55:00Z,fanduel,14b962d03c5ef3a72c429b6067c78e4a
+2025-12-16,2025020518.0,Dallas Stars,Los Angeles Kings,1.75,2.12,-1.5,2.98,1.4,5.5,2.14,1.71,,2025-12-16T00:55:00Z,fanduel,01356eb2e19017d9fb4ed07263b6c2c9
+2025-12-16,2025020520.0,Toronto Maple Leafs,Chicago Blackhawks,1.02,12.0,,,,,,,,2025-12-16T23:55:00Z,fanduel,4f9bcbd1971ef81e1b7c5f554a482fd8
+2025-12-16,2025020521.0,Montréal Canadiens,Philadelphia Flyers,41.0,1.0,,,,,,,,2025-12-16T23:55:00Z,draftkings,11b78b1c56525db1d6ed53621385514b
+2025-12-16,2025020525.0,Columbus Blue Jackets,Anaheim Ducks,1.8,1.95,,,,,,,,2025-12-16T23:55:00Z,mybookieag,0184f02a7b94ad505a0985b385457eae
+2025-12-16,2025020524.0,Pittsburgh Penguins,Edmonton Oilers,36.0,1.0,3.5,1.37,2.98,8.5,1.91,1.85,,2025-12-16T23:55:00Z,fanduel,835879ed2c02c208fabab64ffcd76110
+2025-12-17,2025020526.0,Minnesota Wild,Washington Capitals,1.05,9.3,-2.5,1.98,1.78,4.5,2.06,1.72,,2025-12-17T00:55:00Z,fanduel,fee39d90212c80a2aa43cadee0346e07
+2025-12-17,2025020527.0,San Jose Sharks,Calgary Flames,2.16,1.71,1.5,1.47,2.72,5.5,1.82,2.0,,2025-12-17T02:55:00Z,fanduel,59d5bc8288bdcfa050b77ef76d89afcb
+2025-12-17,2025020528.0,Seattle Kraken,Colorado Avalanche,3.55,1.31,1.5,2.04,1.78,5.5,1.75,2.1,,2025-12-17T02:55:00Z,fanduel,5cb5d42ac11c270386e34bd69d66d3a1
+2025-12-18,2025020529.0,Florida Panthers,Los Angeles Kings,1.02,15.0,-1.5,3.4,1.3,,,,,2025-12-18T00:25:00Z,fanduel,b32681a645193226aa78e32a80d782dd
+2025-12-18,2025020530.0,Detroit Red Wings,Utah Mammoth,6.4,1.11,1.5,1.65,2.18,4.5,2.12,1.68,,2025-12-18T00:25:00Z,fanduel,5ba327a174863a724ce8dade2ffd10d3
+2025-12-18,2025020531.0,St. Louis Blues,Winnipeg Jets,1.29,3.5,-1.5,2.42,1.53,3.5,2.75,1.43,,2025-12-18T00:55:00Z,fanduel,3b8f1cb6275a2a64b2309a4754c99a0f
+2025-12-18,2025020532.0,Nashville Predators,Carolina Hurricanes,4.7,1.18,1.5,1.88,1.88,3.5,2.72,1.43,,2025-12-18T00:55:00Z,fanduel,1f777fc1203b4bc00c54fc6b816030a1
+2025-12-18,2025020533.0,Vegas Golden Knights,New Jersey Devils,1.57,2.46,-1.5,2.44,1.56,5.5,2.04,1.78,,2025-12-18T02:55:00Z,fanduel,977e2d27188bf727b2d515b50e47eb51
+2025-12-18,2025020534.0,Boston Bruins,Edmonton Oilers,,,2.5,1.77,2.0,,,,,2025-12-18T23:55:00Z,fanduel,12a55323355dc9b4aae29c08f12f02ce
+2025-12-18,2025020538.0,Tampa Bay Lightning,Los Angeles Kings,18.0,1.01,,,,,,,,2025-12-18T23:55:00Z,fanduel,bca0b813e00f716ed89ee844a2e14949
+2025-12-18,2025020540.0,Columbus Blue Jackets,Minnesota Wild,11.6,1.03,1.5,1.76,2.02,,,,,2025-12-18T23:55:00Z,fanduel,22cb3b1ea9f99044190acb7af690468f
+2025-12-18,2025020535.0,Buffalo Sabres,Philadelphia Flyers,1.1,6.6,-1.5,1.83,1.93,6.5,1.62,2.22,,2025-12-18T23:55:00Z,fanduel,5550bf78ae37647b1bf430ab3af463ed
+2025-12-19,2025020541.0,St. Louis Blues,New York Rangers,2.02,1.77,1.5,1.18,4.6,4.5,2.22,1.62,,2025-12-19T00:55:00Z,fanduel,a2689ed3e13096b268747cb9f04c3a41
+2025-12-19,2025020542.0,Calgary Flames,Seattle Kraken,1.59,2.32,-1.5,2.78,1.42,3.5,1.68,2.14,,2025-12-19T01:55:00Z,fanduel,7b87c21033184d283884416e9f648ae4
+2025-12-19,2025020543.0,San Jose Sharks,Dallas Stars,2.68,1.49,1.5,1.68,2.2,5.5,1.71,2.14,,2025-12-19T02:55:00Z,fanduel,3b4dae2540548c9ed214ba0a11cf9051
+2025-12-19,2025020544.0,Florida Panthers,Carolina Hurricanes,,,1.5,2.0,1.77,,,,,2025-12-19T23:55:00Z,fanduel,76ac8ed2df011c6f00851ef459f9c046
+2025-12-20,2025020546.0,Colorado Avalanche,Winnipeg Jets,1.07,8.0,-2.5,1.66,2.16,6.5,2.18,1.65,,2025-12-20T01:55:00Z,fanduel,6a5f4f43603fc2db3f24a6f34b969c36
+2025-12-20,2025020547.0,Utah Mammoth,New Jersey Devils,1.3,3.4,-1.5,1.91,1.85,5.5,2.48,1.51,,2025-12-20T01:55:00Z,fanduel,aa0e9d3e37b8058fce0aa5913f869ff8
+2025-12-20,2025020548.0,Anaheim Ducks,Dallas Stars,1.85,1.98,-1.5,2.98,1.4,6.5,1.98,1.83,,2025-12-20T02:55:00Z,fanduel,6dcbb1462eef0484928c1d0c6536cee9
+2025-12-20,2025020555.0,Boston Bruins,Vancouver Canucks,1.76,2.04,,,,,,,,2025-12-20T23:55:00Z,fanduel,1b0448c206b7d4429320857adb268001
+2025-12-20,2025020557.0,Tampa Bay Lightning,Carolina Hurricanes,1.01,16.0,-1.5,1.98,1.78,,,,,2025-12-20T23:55:00Z,fanduel,f130a0628194ca1995d0946b6e1aeade
+2025-12-20,2025020558.0,Nashville Predators,Toronto Maple Leafs,1.0,31.0,,,,,,,,2025-12-20T23:55:00Z,draftkings,57f602897d7c172a3f5dd3b8e18ef261
+2025-12-21,2025020559.0,Calgary Flames,Vegas Golden Knights,2.08,1.77,1.5,1.42,2.9,5.5,1.91,1.91,,2025-12-21T02:55:00Z,fanduel,a7537cad6a1c7c74425380ab020c705f
+2025-12-21,2025020560.0,Anaheim Ducks,Columbus Blue Jackets,1.87,1.98,-1.5,2.94,1.41,6.5,1.71,2.14,,2025-12-21T02:55:00Z,fanduel,dbf121ff4c51037e63d0bf6dcb0e3ea5
+2025-12-21,2025020561.0,San Jose Sharks,Seattle Kraken,1.79,2.05,-1.5,2.9,1.43,6.5,2.08,1.76,,2025-12-21T02:55:00Z,fanduel,0cb0cc705caaef84a1be64c56c89c3f9
+2025-12-21,2025020563.0,Minnesota Wild,Colorado Avalanche,11.0,1.03,2.5,2.36,1.56,4.5,1.57,2.32,,2025-12-21T22:55:00Z,fanduel,1e60ef01632cd49fdaf2a19d16a3ffa3
+2025-12-21,2025020564.0,Boston Bruins,Ottawa Senators,5.3,1.15,2.5,1.78,1.98,8.5,2.08,1.71,,2025-12-21T23:55:00Z,fanduel,5aa6ecbd97cfbce0e36716776b44d8b7
+2025-12-21,2025020565.0,New Jersey Devils,Buffalo Sabres,1.23,4.0,-1.5,1.71,2.08,5.5,2.16,1.66,,2025-12-21T23:55:00Z,fanduel,38264988b922ce4df575776b6a727e9f
+2025-12-21,2025020566.0,Pittsburgh Penguins,Montréal Canadiens,1.38,2.96,-1.5,2.08,1.71,7.5,2.06,1.72,,2025-12-21T23:55:00Z,fanduel,3ed7bb3c6bb5a1fdd95c0e5e5cce3a16
+2025-12-21,2025020567.0,Nashville Predators,New York Rangers,1.87,1.9,-1.5,3.55,1.28,4.5,1.98,1.78,,2025-12-21T23:55:00Z,fanduel,039404565e6d31e200aa3c58877e1ae6
+2025-12-21,2025020568.0,Dallas Stars,Toronto Maple Leafs,1.21,4.3,-1.5,1.65,2.18,5.5,2.3,1.59,,2025-12-21T23:55:00Z,fanduel,a7a1f268e4e96e90544666046c1cb59a
+2025-12-21,2025020569.0,Utah Mammoth,Winnipeg Jets,1.14,5.4,-2.5,2.04,1.74,5.5,1.68,2.12,,2025-12-21T23:55:00Z,fanduel,31c6e2b3c2317bd1a154f184a8f38feb
+2025-12-22,2025020570.0,Edmonton Oilers,Vegas Golden Knights,1.8,2.04,-1.5,2.9,1.42,6.5,1.98,1.83,,2025-12-22T00:55:00Z,fanduel,24e1e34bcdac8008d918a19f11594728
+2025-12-23,2025020572.0,Philadelphia Flyers,Vancouver Canucks,1.02,13.0,-2.5,1.88,1.88,3.5,2.26,1.61,,2025-12-23T00:25:00Z,fanduel,1050cfddbf5f214dd0ebb29b153d8149
+2025-12-23,2025020573.0,Anaheim Ducks,Seattle Kraken,1.56,2.46,-1.5,2.32,1.62,6.5,1.87,1.95,,2025-12-23T02:55:00Z,fanduel,8e1c1e602dd19af1c7a819decb252b68
+2025-12-23,2025020574.0,Los Angeles Kings,Columbus Blue Jackets,1.62,2.34,-1.5,2.54,1.52,5.5,1.83,1.98,,2025-12-23T02:55:00Z,fanduel,4f0be3d4658ff7ad2ebd5d86e98b771d
